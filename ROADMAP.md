@@ -1,7 +1,7 @@
 # TerpPlan Roadmap
 
 ## Part 1: Data (Python)
-- [ ] 1. Project scaffold + explore both APIs, save samples
+- [X] 1. Project scaffold + explore both APIs, save samples
 - [ ] 2. umd.io client: pagination, rate limiting, retries
 - [ ] 3. Data models: times to minutes, TBA/online, discussions
 - [ ] 4. Save a full semester snapshot
