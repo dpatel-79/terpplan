@@ -1,0 +1,422 @@
+[
+  {
+    "course": "CMSC330",
+    "section_id": "CMSC330-0101",
+    "semester": "202701",
+    "number": "0101",
+    "seats": "30",
+    "meetings": [
+      {
+        "days": "TuTh",
+        "room": "0324",
+        "building": "IRB",
+        "classtype": "",
+        "start_time": "9:30am",
+        "end_time": "10:45am"
+      },
+      {
+        "days": "F",
+        "room": "1122",
+        "building": "CSI",
+        "classtype": "Discussion",
+        "start_time": "9:00am",
+        "end_time": "9:50am"
+      }
+    ],
+    "open_seats": "0",
+    "waitlist": "0",
+    "instructors": [
+      "Anwar Mamat"
+    ]
+  },
+  {
+    "course": "CMSC330",
+    "section_id": "CMSC330-0102",
+    "semester": "202701",
+    "number": "0102",
+    "seats": "30",
+    "meetings": [
+      {
+        "days": "TuTh",
+        "room": "0324",
+        "building": "IRB",
+        "classtype": "",
+        "start_time": "9:30am",
+        "end_time": "10:45am"
+      },
+      {
+        "days": "F",
+        "room": "1122",
+        "building": "CSI",
+        "classtype": "Discussion",
+        "start_time": "10:00am",
+        "end_time": "10:50am"
+      }
+    ],
+    "open_seats": "0",
+    "waitlist": "0",
+    "instructors": [
+      "Anwar Mamat"
+    ]
+  },
+  {
+    "course": "CMSC330",
+    "section_id": "CMSC330-0103",
+    "semester": "202701",
+    "number": "0103",
+    "seats": "36",
+    "meetings": [
+      {
+        "days": "TuTh",
+        "room": "0324",
+        "building": "IRB",
+        "classtype": "",
+        "start_time": "9:30am",
+        "end_time": "10:45am"
+      },
+      {
+        "days": "F",
+        "room": "1122",
+        "building": "CSI",
+        "classtype": "Discussion",
+        "start_time": "12:00pm",
+        "end_time": "12:50pm"
+      }
+    ],
+    "open_seats": "0",
+    "waitlist": "0",
+    "instructors": [
+      "Anwar Mamat"
+    ]
+  },
+  {
+    "course": "CMSC330",
+    "section_id": "CMSC330-0105",
+    "semester": "202701",
+    "number": "0105",
+    "seats": "36",
+    "meetings": [
+      {
+        "days": "TuTh",
+        "room": "0324",
+        "building": "IRB",
+        "classtype": "",
+        "start_time": "9:30am",
+        "end_time": "10:45am"
+      },
+      {
+        "days": "F",
+        "room": "1121",
+        "building": "CSI",
+        "classtype": "Discussion",
+        "start_time": "1:00pm",
+        "end_time": "1:50pm"
+      }
+    ],
+    "open_seats": "0",
+    "waitlist": "0",
+    "instructors": [
+      "Anwar Mamat"
+    ]
+  },
+  {
+    "course": "CMSC330",
+    "section_id": "CMSC330-0106",
+    "semester": "202701",
+    "number": "0106",
+    "seats": "36",
+    "meetings": [
+      {
+        "days": "TuTh",
+        "room": "0324",
+        "building": "IRB",
+        "classtype": "",
+        "start_time": "9:30am",
+        "end_time": "10:45am"
+      },
+      {
+        "days": "F",
+        "room": "2118",
+        "building": "CSI",
+        "classtype": "Discussion",
+        "start_time": "2:00pm",
+        "end_time": "2:50pm"
+      }
+    ],
+    "open_seats": "0",
+    "waitlist": "0",
+    "instructors": [
+      "Anwar Mamat"
+    ]
+  },
+  {
+    "course": "CMSC330",
+    "section_id": "CMSC330-0201",
+    "semester": "202701",
+    "number": "0201",
+    "seats": "36",
+    "meetings": [
+      {
+        "days": "TuTh",
+        "room": "1115",
+        "building": "CSI",
+        "classtype": "",
+        "start_time": "2:00pm",
+        "end_time": "3:15pm"
+      },
+      {
+        "days": "F",
+        "room": "2107",
+        "building": "CSI",
+        "classtype": "Discussion",
+        "start_time": "10:00am",
+        "end_time": "10:50am"
+      }
+    ],
+    "open_seats": "4",
+    "waitlist": "0",
+    "instructors": [
+      "Cliff Bakalian"
+    ]
+  },
+  {
+    "course": "CMSC330",
+    "section_id": "CMSC330-0202",
+    "semester": "202701",
+    "number": "0202",
+    "seats": "36",
+    "meetings": [
+      {
+        "days": "TuTh",
+        "room": "1115",
+        "building": "CSI",
+        "classtype": "",
+        "start_time": "2:00pm",
+        "end_time": "3:15pm"
+      },
+      {
+        "days": "F",
+        "room": "2107",
+        "building": "CSI",
+        "classtype": "Discussion",
+        "start_time": "11:00am",
+        "end_time": "11:50am"
+      }
+    ],
+    "open_seats": "1",
+    "waitlist": "0",
+    "instructors": [
+      "Cliff Bakalian"
+    ]
+  },
+  {
+    "course": "CMSC330",
+    "section_id": "CMSC330-0203",
+    "semester": "202701",
+    "number": "0203",
+    "seats": "36",
+    "meetings": [
+      {
+        "days": "TuTh",
+        "room": "1115",
+        "building": "CSI",
+        "classtype": "",
+        "start_time": "2:00pm",
+        "end_time": "3:15pm"
+      },
+      {
+        "days": "F",
+        "room": "2118",
+        "building": "CSI",
+        "classtype": "Discussion",
+        "start_time": "11:00am",
+        "end_time": "11:50am"
+      }
+    ],
+    "open_seats": "0",
+    "waitlist": "0",
+    "instructors": [
+      "Cliff Bakalian"
+    ]
+  },
+  {
+    "course": "CMSC330",
+    "section_id": "CMSC330-0204",
+    "semester": "202701",
+    "number": "0204",
+    "seats": "36",
+    "meetings": [
+      {
+        "days": "TuTh",
+        "room": "1115",
+        "building": "CSI",
+        "classtype": "",
+        "start_time": "2:00pm",
+        "end_time": "3:15pm"
+      },
+      {
+        "days": "F",
+        "room": "2120",
+        "building": "CSI",
+        "classtype": "Discussion",
+        "start_time": "12:00pm",
+        "end_time": "12:50pm"
+      }
+    ],
+    "open_seats": "0",
+    "waitlist": "0",
+    "instructors": [
+      "Cliff Bakalian"
+    ]
+  },
+  {
+    "course": "CMSC330",
+    "section_id": "CMSC330-0302",
+    "semester": "202701",
+    "number": "0302",
+    "seats": "36",
+    "meetings": [
+      {
+        "days": "TuTh",
+        "room": "0324",
+        "building": "IRB",
+        "classtype": "",
+        "start_time": "3:30pm",
+        "end_time": "4:45pm"
+      },
+      {
+        "days": "F",
+        "room": "2120",
+        "building": "CSI",
+        "classtype": "Discussion",
+        "start_time": "10:00am",
+        "end_time": "10:50am"
+      }
+    ],
+    "open_seats": "24",
+    "waitlist": "0",
+    "instructors": [
+      "Cliff Bakalian"
+    ]
+  },
+  {
+    "course": "CMSC330",
+    "section_id": "CMSC330-0303",
+    "semester": "202701",
+    "number": "0303",
+    "seats": "36",
+    "meetings": [
+      {
+        "days": "TuTh",
+        "room": "0324",
+        "building": "IRB",
+        "classtype": "",
+        "start_time": "3:30pm",
+        "end_time": "4:45pm"
+      },
+      {
+        "days": "F",
+        "room": "2120",
+        "building": "CSI",
+        "classtype": "Discussion",
+        "start_time": "11:00am",
+        "end_time": "11:50am"
+      }
+    ],
+    "open_seats": "4",
+    "waitlist": "0",
+    "instructors": [
+      "Cliff Bakalian"
+    ]
+  },
+  {
+    "course": "CMSC330",
+    "section_id": "CMSC330-0304",
+    "semester": "202701",
+    "number": "0304",
+    "seats": "36",
+    "meetings": [
+      {
+        "days": "TuTh",
+        "room": "0324",
+        "building": "IRB",
+        "classtype": "",
+        "start_time": "3:30pm",
+        "end_time": "4:45pm"
+      },
+      {
+        "days": "F",
+        "room": "2118",
+        "building": "CSI",
+        "classtype": "Discussion",
+        "start_time": "12:00pm",
+        "end_time": "12:50pm"
+      }
+    ],
+    "open_seats": "6",
+    "waitlist": "0",
+    "instructors": [
+      "Cliff Bakalian"
+    ]
+  },
+  {
+    "course": "CMSC330",
+    "section_id": "CMSC330-0305",
+    "semester": "202701",
+    "number": "0305",
+    "seats": "36",
+    "meetings": [
+      {
+        "days": "TuTh",
+        "room": "0324",
+        "building": "IRB",
+        "classtype": "",
+        "start_time": "3:30pm",
+        "end_time": "4:45pm"
+      },
+      {
+        "days": "F",
+        "room": "2120",
+        "building": "CSI",
+        "classtype": "Discussion",
+        "start_time": "1:00pm",
+        "end_time": "1:50pm"
+      }
+    ],
+    "open_seats": "0",
+    "waitlist": "0",
+    "instructors": [
+      "Cliff Bakalian"
+    ]
+  },
+  {
+    "course": "CMSC330",
+    "section_id": "CMSC330-0307",
+    "semester": "202701",
+    "number": "0307",
+    "seats": "36",
+    "meetings": [
+      {
+        "days": "TuTh",
+        "room": "0324",
+        "building": "IRB",
+        "classtype": "",
+        "start_time": "3:30pm",
+        "end_time": "4:45pm"
+      },
+      {
+        "days": "F",
+        "room": "2120",
+        "building": "CSI",
+        "classtype": "Discussion",
+        "start_time": "3:00pm",
+        "end_time": "3:50pm"
+      }
+    ],
+    "open_seats": "0",
+    "waitlist": "0",
+    "instructors": [
+      "Cliff Bakalian"
+    ]
+  }
+]

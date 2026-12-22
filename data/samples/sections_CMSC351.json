@@ -1,0 +1,90 @@
+[
+  {
+    "course": "CMSC351",
+    "section_id": "CMSC351-0101",
+    "semester": "202701",
+    "number": "0101",
+    "seats": "150",
+    "meetings": [
+      {
+        "days": "MWF",
+        "room": "0324",
+        "building": "IRB",
+        "classtype": "",
+        "start_time": "10:00am",
+        "end_time": "10:50am"
+      }
+    ],
+    "open_seats": "0",
+    "waitlist": "0",
+    "instructors": [
+      "Ting Jiang"
+    ]
+  },
+  {
+    "course": "CMSC351",
+    "section_id": "CMSC351-0201",
+    "semester": "202701",
+    "number": "0201",
+    "seats": "150",
+    "meetings": [
+      {
+        "days": "MWF",
+        "room": "0324",
+        "building": "IRB",
+        "classtype": "",
+        "start_time": "2:00pm",
+        "end_time": "2:50pm"
+      }
+    ],
+    "open_seats": "0",
+    "waitlist": "0",
+    "instructors": [
+      "Ting Jiang"
+    ]
+  },
+  {
+    "course": "CMSC351",
+    "section_id": "CMSC351-0301",
+    "semester": "202701",
+    "number": "0301",
+    "seats": "140",
+    "meetings": [
+      {
+        "days": "MWF",
+        "room": "1115",
+        "building": "CSI",
+        "classtype": "",
+        "start_time": "11:00am",
+        "end_time": "11:50am"
+      }
+    ],
+    "open_seats": "77",
+    "waitlist": "0",
+    "instructors": [
+      "Clyde Kruskal"
+    ]
+  },
+  {
+    "course": "CMSC351",
+    "section_id": "CMSC351-0401",
+    "semester": "202701",
+    "number": "0401",
+    "seats": "140",
+    "meetings": [
+      {
+        "days": "MWF",
+        "room": "1115",
+        "building": "CSI",
+        "classtype": "",
+        "start_time": "12:00pm",
+        "end_time": "12:50pm"
+      }
+    ],
+    "open_seats": "40",
+    "waitlist": "0",
+    "instructors": [
+      "Clyde Kruskal"
+    ]
+  }
+]

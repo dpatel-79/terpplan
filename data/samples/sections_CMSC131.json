@@ -1,0 +1,272 @@
+[
+  {
+    "course": "CMSC131",
+    "section_id": "CMSC131-0101",
+    "semester": "202701",
+    "number": "0101",
+    "seats": "30",
+    "meetings": [
+      {
+        "days": "MWF",
+        "room": "0324",
+        "building": "IRB",
+        "classtype": "",
+        "start_time": "1:00pm",
+        "end_time": "1:50pm"
+      },
+      {
+        "days": "TuTh",
+        "room": "2118",
+        "building": "CSI",
+        "classtype": "Discussion",
+        "start_time": "9:30am",
+        "end_time": "10:20am"
+      }
+    ],
+    "open_seats": "24",
+    "waitlist": "0",
+    "instructors": [
+      "Nora Burkhauser"
+    ]
+  },
+  {
+    "course": "CMSC131",
+    "section_id": "CMSC131-0102",
+    "semester": "202701",
+    "number": "0102",
+    "seats": "30",
+    "meetings": [
+      {
+        "days": "MWF",
+        "room": "0324",
+        "building": "IRB",
+        "classtype": "",
+        "start_time": "1:00pm",
+        "end_time": "1:50pm"
+      },
+      {
+        "days": "TuTh",
+        "room": "2107",
+        "building": "CSI",
+        "classtype": "Discussion",
+        "start_time": "12:30pm",
+        "end_time": "1:20pm"
+      }
+    ],
+    "open_seats": "22",
+    "waitlist": "0",
+    "instructors": [
+      "Nora Burkhauser"
+    ]
+  },
+  {
+    "course": "CMSC131",
+    "section_id": "CMSC131-0103",
+    "semester": "202701",
+    "number": "0103",
+    "seats": "30",
+    "meetings": [
+      {
+        "days": "MWF",
+        "room": "0324",
+        "building": "IRB",
+        "classtype": "",
+        "start_time": "1:00pm",
+        "end_time": "1:50pm"
+      },
+      {
+        "days": "TuTh",
+        "room": "2118",
+        "building": "CSI",
+        "classtype": "Discussion",
+        "start_time": "12:30pm",
+        "end_time": "1:20pm"
+      }
+    ],
+    "open_seats": "23",
+    "waitlist": "0",
+    "instructors": [
+      "Nora Burkhauser"
+    ]
+  },
+  {
+    "course": "CMSC131",
+    "section_id": "CMSC131-0104",
+    "semester": "202701",
+    "number": "0104",
+    "seats": "30",
+    "meetings": [
+      {
+        "days": "MWF",
+        "room": "0324",
+        "building": "IRB",
+        "classtype": "",
+        "start_time": "1:00pm",
+        "end_time": "1:50pm"
+      },
+      {
+        "days": "TuTh",
+        "room": "2118",
+        "building": "CSI",
+        "classtype": "Discussion",
+        "start_time": "3:00pm",
+        "end_time": "3:50pm"
+      }
+    ],
+    "open_seats": "27",
+    "waitlist": "0",
+    "instructors": [
+      "Nora Burkhauser"
+    ]
+  },
+  {
+    "course": "CMSC131",
+    "section_id": "CMSC131-0105",
+    "semester": "202701",
+    "number": "0105",
+    "seats": "30",
+    "meetings": [
+      {
+        "days": "MWF",
+        "room": "0324",
+        "building": "IRB",
+        "classtype": "",
+        "start_time": "1:00pm",
+        "end_time": "1:50pm"
+      },
+      {
+        "days": "TuTh",
+        "room": "2107",
+        "building": "CSI",
+        "classtype": "Discussion",
+        "start_time": "11:00am",
+        "end_time": "11:50am"
+      }
+    ],
+    "open_seats": "20",
+    "waitlist": "0",
+    "instructors": [
+      "Nora Burkhauser"
+    ]
+  },
+  {
+    "course": "CMSC131",
+    "section_id": "CMSC131-0201",
+    "semester": "202701",
+    "number": "0201",
+    "seats": "29",
+    "meetings": [
+      {
+        "days": "MW",
+        "room": "1115",
+        "building": "CSI",
+        "classtype": "",
+        "start_time": "2:00pm",
+        "end_time": "3:15pm"
+      },
+      {
+        "days": "TuTh",
+        "room": "2118",
+        "building": "CSI",
+        "classtype": "Discussion",
+        "start_time": "2:00pm",
+        "end_time": "2:50pm"
+      }
+    ],
+    "open_seats": "0",
+    "waitlist": "0",
+    "instructors": [
+      "Elias Gonzalez"
+    ]
+  },
+  {
+    "course": "CMSC131",
+    "section_id": "CMSC131-0202",
+    "semester": "202701",
+    "number": "0202",
+    "seats": "29",
+    "meetings": [
+      {
+        "days": "MW",
+        "room": "1115",
+        "building": "CSI",
+        "classtype": "",
+        "start_time": "2:00pm",
+        "end_time": "3:15pm"
+      },
+      {
+        "days": "TuTh",
+        "room": "2107",
+        "building": "CSI",
+        "classtype": "Discussion",
+        "start_time": "9:30am",
+        "end_time": "10:20am"
+      }
+    ],
+    "open_seats": "0",
+    "waitlist": "0",
+    "instructors": [
+      "Elias Gonzalez"
+    ]
+  },
+  {
+    "course": "CMSC131",
+    "section_id": "CMSC131-0203",
+    "semester": "202701",
+    "number": "0203",
+    "seats": "29",
+    "meetings": [
+      {
+        "days": "MW",
+        "room": "1115",
+        "building": "CSI",
+        "classtype": "",
+        "start_time": "2:00pm",
+        "end_time": "3:15pm"
+      },
+      {
+        "days": "TuTh",
+        "room": "3118",
+        "building": "CSI",
+        "classtype": "Discussion",
+        "start_time": "11:00am",
+        "end_time": "11:50am"
+      }
+    ],
+    "open_seats": "0",
+    "waitlist": "0",
+    "instructors": [
+      "Elias Gonzalez"
+    ]
+  },
+  {
+    "course": "CMSC131",
+    "section_id": "CMSC131-0204",
+    "semester": "202701",
+    "number": "0204",
+    "seats": "29",
+    "meetings": [
+      {
+        "days": "MW",
+        "room": "1115",
+        "building": "CSI",
+        "classtype": "",
+        "start_time": "2:00pm",
+        "end_time": "3:15pm"
+      },
+      {
+        "days": "TuTh",
+        "room": "2107",
+        "building": "CSI",
+        "classtype": "Discussion",
+        "start_time": "4:00pm",
+        "end_time": "4:50pm"
+      }
+    ],
+    "open_seats": "3",
+    "waitlist": "0",
+    "instructors": [
+      "Elias Gonzalez"
+    ]
+  }
+]

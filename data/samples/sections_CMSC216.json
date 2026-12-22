@@ -1,0 +1,452 @@
+[
+  {
+    "course": "CMSC216",
+    "section_id": "CMSC216-0101",
+    "semester": "202701",
+    "number": "0101",
+    "seats": "30",
+    "meetings": [
+      {
+        "days": "TuTh",
+        "room": "0202",
+        "building": "ESJ",
+        "classtype": "",
+        "start_time": "11:00am",
+        "end_time": "12:15pm"
+      },
+      {
+        "days": "MW",
+        "room": "1121",
+        "building": "CSI",
+        "classtype": "Discussion",
+        "start_time": "9:00am",
+        "end_time": "9:50am"
+      }
+    ],
+    "open_seats": "0",
+    "waitlist": "0",
+    "instructors": [
+      "Christopher Kauffman"
+    ]
+  },
+  {
+    "course": "CMSC216",
+    "section_id": "CMSC216-0102",
+    "semester": "202701",
+    "number": "0102",
+    "seats": "30",
+    "meetings": [
+      {
+        "days": "TuTh",
+        "room": "0202",
+        "building": "ESJ",
+        "classtype": "",
+        "start_time": "11:00am",
+        "end_time": "12:15pm"
+      },
+      {
+        "days": "MW",
+        "room": "1121",
+        "building": "CSI",
+        "classtype": "Discussion",
+        "start_time": "11:00am",
+        "end_time": "11:50am"
+      }
+    ],
+    "open_seats": "0",
+    "waitlist": "0",
+    "instructors": [
+      "Christopher Kauffman"
+    ]
+  },
+  {
+    "course": "CMSC216",
+    "section_id": "CMSC216-0103",
+    "semester": "202701",
+    "number": "0103",
+    "seats": "30",
+    "meetings": [
+      {
+        "days": "TuTh",
+        "room": "0202",
+        "building": "ESJ",
+        "classtype": "",
+        "start_time": "11:00am",
+        "end_time": "12:15pm"
+      },
+      {
+        "days": "MW",
+        "room": "3118",
+        "building": "CSI",
+        "classtype": "Discussion",
+        "start_time": "9:00am",
+        "end_time": "9:50am"
+      }
+    ],
+    "open_seats": "0",
+    "waitlist": "0",
+    "instructors": [
+      "Christopher Kauffman"
+    ]
+  },
+  {
+    "course": "CMSC216",
+    "section_id": "CMSC216-0104",
+    "semester": "202701",
+    "number": "0104",
+    "seats": "30",
+    "meetings": [
+      {
+        "days": "TuTh",
+        "room": "0202",
+        "building": "ESJ",
+        "classtype": "",
+        "start_time": "11:00am",
+        "end_time": "12:15pm"
+      },
+      {
+        "days": "MW",
+        "room": "3118",
+        "building": "CSI",
+        "classtype": "Discussion",
+        "start_time": "10:00am",
+        "end_time": "10:50am"
+      }
+    ],
+    "open_seats": "0",
+    "waitlist": "0",
+    "instructors": [
+      "Christopher Kauffman"
+    ]
+  },
+  {
+    "course": "CMSC216",
+    "section_id": "CMSC216-0105",
+    "semester": "202701",
+    "number": "0105",
+    "seats": "30",
+    "meetings": [
+      {
+        "days": "TuTh",
+        "room": "0202",
+        "building": "ESJ",
+        "classtype": "",
+        "start_time": "11:00am",
+        "end_time": "12:15pm"
+      },
+      {
+        "days": "MW",
+        "room": "3118",
+        "building": "CSI",
+        "classtype": "Discussion",
+        "start_time": "2:00pm",
+        "end_time": "2:50pm"
+      }
+    ],
+    "open_seats": "0",
+    "waitlist": "0",
+    "instructors": [
+      "Christopher Kauffman"
+    ]
+  },
+  {
+    "course": "CMSC216",
+    "section_id": "CMSC216-0107",
+    "semester": "202701",
+    "number": "0107",
+    "seats": "30",
+    "meetings": [
+      {
+        "days": "TuTh",
+        "room": "0202",
+        "building": "ESJ",
+        "classtype": "",
+        "start_time": "11:00am",
+        "end_time": "12:15pm"
+      },
+      {
+        "days": "MW",
+        "room": "2118",
+        "building": "CSI",
+        "classtype": "Discussion",
+        "start_time": "12:00pm",
+        "end_time": "12:50pm"
+      }
+    ],
+    "open_seats": "0",
+    "waitlist": "0",
+    "instructors": [
+      "Christopher Kauffman"
+    ]
+  },
+  {
+    "course": "CMSC216",
+    "section_id": "CMSC216-0201",
+    "semester": "202701",
+    "number": "0201",
+    "seats": "30",
+    "meetings": [
+      {
+        "days": "TuTh",
+        "room": "1115",
+        "building": "CSI",
+        "classtype": "",
+        "start_time": "12:30pm",
+        "end_time": "1:45pm"
+      },
+      {
+        "days": "MW",
+        "room": "1207",
+        "building": "IRB",
+        "classtype": "Discussion",
+        "start_time": "9:00am",
+        "end_time": "9:50am"
+      }
+    ],
+    "open_seats": "20",
+    "waitlist": "0",
+    "instructors": [
+      "Larry Herman"
+    ]
+  },
+  {
+    "course": "CMSC216",
+    "section_id": "CMSC216-0202",
+    "semester": "202701",
+    "number": "0202",
+    "seats": "30",
+    "meetings": [
+      {
+        "days": "TuTh",
+        "room": "1115",
+        "building": "CSI",
+        "classtype": "",
+        "start_time": "12:30pm",
+        "end_time": "1:45pm"
+      },
+      {
+        "days": "MW",
+        "room": "1207",
+        "building": "IRB",
+        "classtype": "Discussion",
+        "start_time": "10:00am",
+        "end_time": "10:50am"
+      }
+    ],
+    "open_seats": "18",
+    "waitlist": "0",
+    "instructors": [
+      "Larry Herman"
+    ]
+  },
+  {
+    "course": "CMSC216",
+    "section_id": "CMSC216-0203",
+    "semester": "202701",
+    "number": "0203",
+    "seats": "30",
+    "meetings": [
+      {
+        "days": "TuTh",
+        "room": "1115",
+        "building": "CSI",
+        "classtype": "",
+        "start_time": "12:30pm",
+        "end_time": "1:45pm"
+      },
+      {
+        "days": "MW",
+        "room": "1207",
+        "building": "IRB",
+        "classtype": "Discussion",
+        "start_time": "11:00am",
+        "end_time": "11:50am"
+      }
+    ],
+    "open_seats": "15",
+    "waitlist": "0",
+    "instructors": [
+      "Larry Herman"
+    ]
+  },
+  {
+    "course": "CMSC216",
+    "section_id": "CMSC216-0204",
+    "semester": "202701",
+    "number": "0204",
+    "seats": "30",
+    "meetings": [
+      {
+        "days": "TuTh",
+        "room": "1115",
+        "building": "CSI",
+        "classtype": "",
+        "start_time": "12:30pm",
+        "end_time": "1:45pm"
+      },
+      {
+        "days": "MW",
+        "room": "2207",
+        "building": "IRB",
+        "classtype": "Discussion",
+        "start_time": "12:00pm",
+        "end_time": "12:50pm"
+      }
+    ],
+    "open_seats": "4",
+    "waitlist": "0",
+    "instructors": [
+      "Larry Herman"
+    ]
+  },
+  {
+    "course": "CMSC216",
+    "section_id": "CMSC216-0301",
+    "semester": "202701",
+    "number": "0301",
+    "seats": "30",
+    "meetings": [
+      {
+        "days": "TuTh",
+        "room": "0324",
+        "building": "IRB",
+        "classtype": "",
+        "start_time": "2:00pm",
+        "end_time": "3:15pm"
+      },
+      {
+        "days": "MW",
+        "room": "2107",
+        "building": "IRB",
+        "classtype": "Discussion",
+        "start_time": "9:00am",
+        "end_time": "9:50am"
+      }
+    ],
+    "open_seats": "22",
+    "waitlist": "0",
+    "instructors": [
+      "Larry Herman"
+    ]
+  },
+  {
+    "course": "CMSC216",
+    "section_id": "CMSC216-0303",
+    "semester": "202701",
+    "number": "0303",
+    "seats": "30",
+    "meetings": [
+      {
+        "days": "TuTh",
+        "room": "0324",
+        "building": "IRB",
+        "classtype": "",
+        "start_time": "2:00pm",
+        "end_time": "3:15pm"
+      },
+      {
+        "days": "MW",
+        "room": "2107",
+        "building": "IRB",
+        "classtype": "Discussion",
+        "start_time": "10:00am",
+        "end_time": "10:50am"
+      }
+    ],
+    "open_seats": "21",
+    "waitlist": "0",
+    "instructors": [
+      "Larry Herman"
+    ]
+  },
+  {
+    "course": "CMSC216",
+    "section_id": "CMSC216-0304",
+    "semester": "202701",
+    "number": "0304",
+    "seats": "30",
+    "meetings": [
+      {
+        "days": "TuTh",
+        "room": "0324",
+        "building": "IRB",
+        "classtype": "",
+        "start_time": "2:00pm",
+        "end_time": "3:15pm"
+      },
+      {
+        "days": "MW",
+        "room": "2207",
+        "building": "IRB",
+        "classtype": "Discussion",
+        "start_time": "11:00am",
+        "end_time": "11:50am"
+      }
+    ],
+    "open_seats": "14",
+    "waitlist": "0",
+    "instructors": [
+      "Larry Herman"
+    ]
+  },
+  {
+    "course": "CMSC216",
+    "section_id": "CMSC216-0305",
+    "semester": "202701",
+    "number": "0305",
+    "seats": "30",
+    "meetings": [
+      {
+        "days": "TuTh",
+        "room": "0324",
+        "building": "IRB",
+        "classtype": "",
+        "start_time": "2:00pm",
+        "end_time": "3:15pm"
+      },
+      {
+        "days": "MW",
+        "room": "2107",
+        "building": "IRB",
+        "classtype": "Discussion",
+        "start_time": "12:00pm",
+        "end_time": "12:50pm"
+      }
+    ],
+    "open_seats": "23",
+    "waitlist": "0",
+    "instructors": [
+      "Larry Herman"
+    ]
+  },
+  {
+    "course": "CMSC216",
+    "section_id": "CMSC216-0306",
+    "semester": "202701",
+    "number": "0306",
+    "seats": "30",
+    "meetings": [
+      {
+        "days": "TuTh",
+        "room": "0324",
+        "building": "IRB",
+        "classtype": "",
+        "start_time": "2:00pm",
+        "end_time": "3:15pm"
+      },
+      {
+        "days": "MW",
+        "room": "2207",
+        "building": "IRB",
+        "classtype": "Discussion",
+        "start_time": "1:00pm",
+        "end_time": "1:50pm"
+      }
+    ],
+    "open_seats": "6",
+    "waitlist": "0",
+    "instructors": [
+      "Larry Herman"
+    ]
+  }
+]

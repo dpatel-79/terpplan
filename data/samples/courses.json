@@ -1,0 +1,2222 @@
+[
+  {
+    "course_id": "CMSC115",
+    "semester": "202701",
+    "name": "Gender, Race and Computing",
+    "dept_id": "CMSC",
+    "department": "Computer Science",
+    "credits": "3",
+    "description": "Race and gender have shaped computing from its earliest histories to contemporary debates over bias in search algorithms, surveillance, and AI. As computational processes shape ever more dimensions of everyday life from the personal to the global scale, understanding how they operate and how power operates within them grows ever more important. Combating racism and sexism is not as simple as ensuring the pool of programmers and engineers is more diverse; structures of power are embedded in digital technologies as they are in all aspects of our society, and we must learn to perceive their operation if we hope to transform them. We will examine how racism and sexism operate in the field of computer science and in everyday uses of digital technologies, while studying how feminist and racial justice movements have created alternative approaches. This class is for anyone who wishes to better understand the relationships between digital technology, structural power, and social justice.",
+    "grading_method": [
+      "Regular"
+    ],
+    "gen_ed": [
+      [
+        "DSSP",
+        "DVUP"
+      ]
+    ],
+    "core": [],
+    "relationships": {
+      "coreqs": null,
+      "prereqs": null,
+      "formerly": null,
+      "restrictions": "Must not have taken CMSC216 or higher.",
+      "additional_info": "Cross-listed with: WGSS115.",
+      "also_offered_as": null,
+      "credit_granted_for": "WGSS115 or CMSC115."
+    },
+    "sections": [
+      "CMSC115-0101",
+      "CMSC115-0102"
+    ]
+  },
+  {
+    "course_id": "CMSC122",
+    "semester": "202701",
+    "name": "Introduction to Computer Programming via the Web",
+    "dept_id": "CMSC",
+    "department": "Computer Science",
+    "credits": "3",
+    "description": "Introduction to computer programming in the context of developing full featured dynamic web sites. Uses a problem solving approach to teach basics of program design and implementation using JavaScript; relates these skills to creation of dynamic web sites; then explores both the potential and limits of web-based information sources for use in research. Intended to help relate a student's major to these emerging technologies.",
+    "grading_method": [
+      "Regular"
+    ],
+    "gen_ed": [
+      [
+        "DSSP"
+      ]
+    ],
+    "core": [],
+    "relationships": {
+      "coreqs": null,
+      "prereqs": null,
+      "formerly": null,
+      "restrictions": "Must not have completed any courses from CMSC131-499 course range; and must not be concurrently enrolled in CMSC131.",
+      "additional_info": null,
+      "also_offered_as": null,
+      "credit_granted_for": "CMSC106, or CMSC122."
+    },
+    "sections": [
+      "CMSC122-0101"
+    ]
+  },
+  {
+    "course_id": "CMSC125",
+    "semester": "202701",
+    "name": "Introduction to Computing",
+    "dept_id": "CMSC",
+    "department": "Computer Science",
+    "credits": "3",
+    "description": "Introduces you to the computing field as a whole. You will gain skills used across the spectrum of computing majors and learn about the great variety of routes into the various areas of study and employment in technological fields.",
+    "grading_method": [
+      "Regular"
+    ],
+    "gen_ed": [
+      [
+        "DSSP"
+      ]
+    ],
+    "core": [],
+    "relationships": {
+      "coreqs": null,
+      "prereqs": "Must have completed or be concurrently enrolled in MATH115 or higher.",
+      "formerly": null,
+      "restrictions": "Must not be in the Computer Science program; and must not have completed any courses from CMSC131-499; and must not have completed BMGT302, IMDM127 or INST126.",
+      "additional_info": null,
+      "also_offered_as": null,
+      "credit_granted_for": "IMDM127 or CMSC125."
+    },
+    "sections": [
+      "CMSC125-0101"
+    ]
+  },
+  {
+    "course_id": "CMSC131",
+    "semester": "202701",
+    "name": "Object-Oriented Programming I",
+    "dept_id": "CMSC",
+    "department": "Computer Science",
+    "credits": "4",
+    "description": "Introduction to programming and computer science. Emphasizes understanding and implementation of applications using object-oriented techniques. Develops skills such as program design and testing as well as implementation of programs using a graphical IDE. Programming done in Java.",
+    "grading_method": [
+      "Regular"
+    ],
+    "gen_ed": [],
+    "core": [],
+    "relationships": {
+      "coreqs": "MATH140.",
+      "prereqs": null,
+      "formerly": null,
+      "restrictions": null,
+      "additional_info": null,
+      "also_offered_as": null,
+      "credit_granted_for": "CMSC131, CMSC133 or CMSC141."
+    },
+    "sections": [
+      "CMSC131-0101",
+      "CMSC131-0102",
+      "CMSC131-0103",
+      "CMSC131-0104",
+      "CMSC131-0105",
+      "CMSC131-0201",
+      "CMSC131-0202",
+      "CMSC131-0203",
+      "CMSC131-0204"
+    ]
+  },
+  {
+    "course_id": "CMSC132",
+    "semester": "202701",
+    "name": "Object-Oriented Programming II",
+    "dept_id": "CMSC",
+    "department": "Computer Science",
+    "credits": "4",
+    "description": "Introduction to use of computers to solve problems using software engineering principles. Design, build, test, and debug medium -size software systems and learn to use relevant tools. Use object-oriented methods to create effective and efficient problem solutions. Use and implement application programming interfaces (APIs). Programming done in Java.",
+    "grading_method": [
+      "Regular"
+    ],
+    "gen_ed": [],
+    "core": [],
+    "relationships": {
+      "coreqs": null,
+      "prereqs": "Minimum grade of C- in CMSC131 or CMSC133; or must have earned a score of 5 on the A Java AP exam; or must have earned a satisfactory score on the departmental placement exam; and minimum grade of C- in MATH140.",
+      "formerly": null,
+      "restrictions": null,
+      "additional_info": null,
+      "also_offered_as": null,
+      "credit_granted_for": "CMSC132 or CMSC142."
+    },
+    "sections": [
+      "CMSC132-0101",
+      "CMSC132-0102",
+      "CMSC132-0103",
+      "CMSC132-0105",
+      "CMSC132-0106",
+      "CMSC132-0201",
+      "CMSC132-0202",
+      "CMSC132-0203",
+      "CMSC132-0205",
+      "CMSC132-0301",
+      "CMSC132-0302",
+      "CMSC132-0303",
+      "CMSC132-0304",
+      "CMSC132-0305",
+      "CMSC132-0401",
+      "CMSC132-0402",
+      "CMSC132-0403",
+      "CMSC132-0405"
+    ]
+  },
+  {
+    "course_id": "CMSC216",
+    "semester": "202701",
+    "name": "Introduction to Computer Systems",
+    "dept_id": "CMSC",
+    "department": "Computer Science",
+    "credits": "4",
+    "description": "Introduction to the interaction between user programs and the operating system/hardware. Major topics include C programming, introductory systems programming, and assembly language. Other concepts covered include UNIX, machine data representation, thread management, optimization, and virtual memory. Programming is done in the Linux Environment.",
+    "grading_method": [
+      "Regular"
+    ],
+    "gen_ed": [],
+    "core": [],
+    "relationships": {
+      "coreqs": null,
+      "prereqs": "Minimum grade of C- in CMSC132; and minimum grade of C- in MATH141.",
+      "formerly": null,
+      "restrictions": "Must be in a major within the CMNS-Computer Science department; or must be in Engineering: Computer program; or must be in the Computer Science Minor program; and Permission of CMSC - Computer Science department.",
+      "additional_info": null,
+      "also_offered_as": null,
+      "credit_granted_for": null
+    },
+    "sections": [
+      "CMSC216-0101",
+      "CMSC216-0102",
+      "CMSC216-0103",
+      "CMSC216-0104",
+      "CMSC216-0105",
+      "CMSC216-0107",
+      "CMSC216-0201",
+      "CMSC216-0202",
+      "CMSC216-0203",
+      "CMSC216-0204",
+      "CMSC216-0301",
+      "CMSC216-0303",
+      "CMSC216-0304",
+      "CMSC216-0305",
+      "CMSC216-0306"
+    ]
+  },
+  {
+    "course_id": "CMSC250",
+    "semester": "202701",
+    "name": "Discrete Structures",
+    "dept_id": "CMSC",
+    "department": "Computer Science",
+    "credits": "4",
+    "description": "Fundamental mathematical concepts related to computer science, including finite and infinite sets, relations, functions, and propositional logic. Introduction to other techniques, modeling and solving problems in computer science. Introduction to permutations, combinations, graphs, and trees with selected applications.",
+    "grading_method": [
+      "Regular"
+    ],
+    "gen_ed": [],
+    "core": [],
+    "relationships": {
+      "coreqs": null,
+      "prereqs": "Minimum grade of C- in CMSC131; and minimum grade of C- in MATH141.",
+      "formerly": null,
+      "restrictions": "Must be in a major within the CMNS-Computer Science department; or must be in Engineering: Computer program; or must be in the Computer Science Minor program; and Permissions of CMSC - Computer Science department.",
+      "additional_info": null,
+      "also_offered_as": null,
+      "credit_granted_for": null
+    },
+    "sections": [
+      "CMSC250-0101",
+      "CMSC250-0102",
+      "CMSC250-0103",
+      "CMSC250-0104",
+      "CMSC250-0105",
+      "CMSC250-0106",
+      "CMSC250-0201",
+      "CMSC250-0202",
+      "CMSC250-0203",
+      "CMSC250-0204",
+      "CMSC250-0205",
+      "CMSC250-0301",
+      "CMSC250-0302"
+    ]
+  },
+  {
+    "course_id": "CMSC250H",
+    "semester": "202701",
+    "name": "Discrete Structures",
+    "dept_id": "CMSC",
+    "department": "Computer Science",
+    "credits": "4",
+    "description": "Fundamental mathematical concepts related to computer science, including finite and infinite sets, relations, functions, and propositional logic. Introduction to other techniques, modeling and solving problems in computer science. Introduction to permutations, combinations, graphs, and trees with selected applications.",
+    "grading_method": [
+      "Regular"
+    ],
+    "gen_ed": [],
+    "core": [],
+    "relationships": {
+      "coreqs": null,
+      "prereqs": "Minimum grade of C- in CMSC131; and minimum grade of C- in MATH141.",
+      "formerly": null,
+      "restrictions": "Must be in a major within the CMNS-Computer Science department; or must be in Engineering: Computer program; or must be in the Computer Science Minor program; and Permissions of CMSC - Computer Science department.",
+      "additional_info": null,
+      "also_offered_as": null,
+      "credit_granted_for": null
+    },
+    "sections": [
+      "CMSC250H-0101"
+    ]
+  },
+  {
+    "course_id": "CMSC298A",
+    "semester": "202701",
+    "name": "Special Topics in Computer Science",
+    "dept_id": "CMSC",
+    "department": "Computer Science",
+    "credits": "1",
+    "description": "Additional Information: Not applicable to the Computer Science major. Up to 6 credits can be included in the total earned credits and GPA calculation for the degree as general electives.",
+    "grading_method": [
+      "Regular",
+      "Pass-Fail",
+      "Audit"
+    ],
+    "gen_ed": [],
+    "core": [],
+    "relationships": {
+      "coreqs": null,
+      "prereqs": null,
+      "formerly": null,
+      "restrictions": null,
+      "additional_info": null,
+      "also_offered_as": null,
+      "credit_granted_for": null
+    },
+    "sections": []
+  },
+  {
+    "course_id": "CMSC298C",
+    "semester": "202701",
+    "name": "Special Topics in Computer Science; Career Launch",
+    "dept_id": "CMSC",
+    "department": "Computer Science",
+    "credits": "3",
+    "description": "Prerequisites:  Minimum grade of C- in CMSC131, INST126 or equivalent Career Launch (CMSC298C) is a choose-your-own-adventure project-based course that provides product development and design-thinking experience.The course runs every spring semester and an application is required to enroll. Participating students grow their professional networks and technical aptitude through course lessons, group work, and industry mentoring. Refer to the Career Launch website for application details: https://catalyst.umd.edu/current-students/programs/career-launch",
+    "grading_method": [
+      "Regular"
+    ],
+    "gen_ed": [],
+    "core": [],
+    "relationships": {
+      "coreqs": null,
+      "prereqs": null,
+      "formerly": null,
+      "restrictions": null,
+      "additional_info": null,
+      "also_offered_as": null,
+      "credit_granted_for": null
+    },
+    "sections": [
+      "CMSC298C-0101"
+    ]
+  },
+  {
+    "course_id": "CMSC298R",
+    "semester": "202701",
+    "name": "Special Topics in Computer Science; Introduction to Computer Science Research",
+    "dept_id": "CMSC",
+    "department": "Computer Science",
+    "credits": "3",
+    "description": "Prerequisites: Minimum grade of C- in CMSc132 and MATH141 Introduces research and the research process and provides necessary skills to be effective in future mentored research projects. Students participate in classroom-based professional development activities, and practice research skills through a semester-long team-based research project. The course also provides an opportunity for self-reflection related to motivation for academic research.",
+    "grading_method": [
+      "Regular"
+    ],
+    "gen_ed": [],
+    "core": [],
+    "relationships": {
+      "coreqs": null,
+      "prereqs": null,
+      "formerly": null,
+      "restrictions": null,
+      "additional_info": null,
+      "also_offered_as": null,
+      "credit_granted_for": null
+    },
+    "sections": [
+      "CMSC298R-0101"
+    ]
+  },
+  {
+    "course_id": "CMSC320",
+    "semester": "202701",
+    "name": "Introduction to Data Science",
+    "dept_id": "CMSC",
+    "department": "Computer Science",
+    "credits": "3",
+    "description": "An introduction to the data science pipeline, i.e., the end-to-end process of going from unstructured, messy data to knowledge and actionable insights. Provides a broad overview of several topics including statistical data analysis, basic data mining and machine learning algorithms, large-scale data management, cloud computing, and information visualization.",
+    "grading_method": [
+      "Regular"
+    ],
+    "gen_ed": [],
+    "core": [],
+    "relationships": {
+      "coreqs": null,
+      "prereqs": "Minimum grade of C- in CMSC216 and CMSC250.",
+      "formerly": null,
+      "restrictions": "Permission of CMNS-Computer Science department.",
+      "additional_info": null,
+      "also_offered_as": null,
+      "credit_granted_for": "CMSC320, DATA320 or STAT426."
+    },
+    "sections": [
+      "CMSC320-0101",
+      "CMSC320-0201",
+      "CMSC320-0301"
+    ]
+  },
+  {
+    "course_id": "CMSC330",
+    "semester": "202701",
+    "name": "Organization of Programming Languages",
+    "dept_id": "CMSC",
+    "department": "Computer Science",
+    "credits": "3",
+    "description": "A study of programming languages, including their syntax, semantics, and implementation. Several different models of languages are discussed, including dynamic, scripting (e.g., Ruby, Python) functional (e.g., OCaml, Haskell, Scheme), and memory safe systems programming (e.g., Rust). Explores language features such as formal syntax, scoping and binding of variables, higher-order programming, typing, and type polymorphism. Introduces finite automata, context free grammar, parsing, lambda calculus, and basics of security attacks and software security.",
+    "grading_method": [
+      "Regular"
+    ],
+    "gen_ed": [],
+    "core": [],
+    "relationships": {
+      "coreqs": null,
+      "prereqs": "Minimum grade of C- in CMSC250 and CMSC216.",
+      "formerly": null,
+      "restrictions": "Must be in a major within the CMNS-Computer Science department; or must be in the Computer Science Minor program; or must be in Engineering: Computer program; and Permission of CMSC - Computer Science department.",
+      "additional_info": null,
+      "also_offered_as": null,
+      "credit_granted_for": null
+    },
+    "sections": [
+      "CMSC330-0101",
+      "CMSC330-0102",
+      "CMSC330-0103",
+      "CMSC330-0105",
+      "CMSC330-0106",
+      "CMSC330-0201",
+      "CMSC330-0202",
+      "CMSC330-0203",
+      "CMSC330-0204",
+      "CMSC330-0302",
+      "CMSC330-0303",
+      "CMSC330-0304",
+      "CMSC330-0305",
+      "CMSC330-0307"
+    ]
+  },
+  {
+    "course_id": "CMSC335",
+    "semester": "202701",
+    "name": "Web Application Development with JavaScript",
+    "dept_id": "CMSC",
+    "department": "Computer Science",
+    "credits": "3",
+    "description": "Provides an introduction to modern ways of developing Web Applications/Services using JavaScript for both front-end and back-end. The course covers topics on fundamental JavaScript language constructs, server-side JavaScript, back-end data persistence, and client-side JavaScript to build Web Applications that interact with Web services and back-end databases.",
+    "grading_method": [
+      "Regular"
+    ],
+    "gen_ed": [],
+    "core": [],
+    "relationships": {
+      "coreqs": null,
+      "prereqs": "Minimum grade of C- in CMSC216 and CMSC250.",
+      "formerly": "CMSC389N.",
+      "restrictions": "Permission of CMNS-Computer Science Department.",
+      "additional_info": null,
+      "also_offered_as": null,
+      "credit_granted_for": "CMSC389N or CMSC335."
+    },
+    "sections": [
+      "CMSC335-0101",
+      "CMSC335-0201"
+    ]
+  },
+  {
+    "course_id": "CMSC351",
+    "semester": "202701",
+    "name": "Algorithms",
+    "dept_id": "CMSC",
+    "department": "Computer Science",
+    "credits": "3",
+    "description": "A systematic study of the complexity of some elementary algorithms related to sorting, graphs and trees, and combinatorics. Algorithms are analyzed using mathematical techniques to solve recurrences and summations.",
+    "grading_method": [
+      "Regular"
+    ],
+    "gen_ed": [],
+    "core": [],
+    "relationships": {
+      "coreqs": null,
+      "prereqs": "Minimum grade of C- in CMSC250 and CMSC216.",
+      "formerly": null,
+      "restrictions": "Must be in a major within the CMNS-Computer Science department; or must be in Engineering: Computer program; or must be in the Computer Science Minor program; and Permission from the CMSC - Computer Science department.",
+      "additional_info": null,
+      "also_offered_as": null,
+      "credit_granted_for": null
+    },
+    "sections": [
+      "CMSC351-0101",
+      "CMSC351-0201",
+      "CMSC351-0301",
+      "CMSC351-0401"
+    ]
+  },
+  {
+    "course_id": "CMSC389A",
+    "semester": "202701",
+    "name": "Special Topics in Computer Science; Modern Software Development with GenAI",
+    "dept_id": "CMSC",
+    "department": "Computer Science",
+    "credits": "3",
+    "description": "PREREQUISITES: Minimum grade of C- in CMSC250 and CMSC216 This course prepares students for the evolving software engineering landscape by teaching them to use AI to boost productivity and build AI-powered applications. Students gain hands-on experience in full-stackdevelopment, leveraging AI tools across the software lifecyclefrom design and coding to testing and cloud deployment while integratingintelligent models such as LLMs and AI agents into their systems. TopicsInclude AI-assisted development (code generation, refactoring, documentation, and agent-based workflows for version control and deployment), building intelligent applications (including RAG pipelines and performance optimization), and core software engineering fundamentals such as version control, architecture, testing,security, UI/UX design, APIs, and cloud deployment. Emphasis is placed on evaluating AI-generated outputs for correctness, security, limitations, and ethical considerations, while using AI to automate testing and quality assurance. Through practical projects, students develop the skills to design and build modern, AI-native software",
+    "grading_method": [
+      "Regular"
+    ],
+    "gen_ed": [],
+    "core": [],
+    "relationships": {
+      "coreqs": null,
+      "prereqs": null,
+      "formerly": null,
+      "restrictions": null,
+      "additional_info": null,
+      "also_offered_as": null,
+      "credit_granted_for": null
+    },
+    "sections": [
+      "CMSC389A-0101"
+    ]
+  },
+  {
+    "course_id": "CMSC396H",
+    "semester": "202701",
+    "name": "Computer Science Honors Seminar",
+    "dept_id": "CMSC",
+    "department": "Computer Science",
+    "credits": "1",
+    "description": "Overview of computer science research activities, techniques, and tools. Diverse research areas will be covered, including systems, networks, artificial intelligence, human-computer interaction, software engineering, graphics, vision, and theory.",
+    "grading_method": [
+      "Regular"
+    ],
+    "gen_ed": [],
+    "core": [],
+    "relationships": {
+      "coreqs": null,
+      "prereqs": "Must have admission into Computer Science Departmental Honors Program.",
+      "formerly": null,
+      "restrictions": "Permission of CMNS-Computer Science department.",
+      "additional_info": "PREREQUISITES: Minimum grade of B- in CMSC216 and CMSC250. Must have admission into the Computer Science Departmental Honors Program.",
+      "also_offered_as": null,
+      "credit_granted_for": null
+    },
+    "sections": [
+      "CMSC396H-0101"
+    ]
+  },
+  {
+    "course_id": "CMSC401",
+    "semester": "202701",
+    "name": "Algorithms for Geospatial Computing",
+    "dept_id": "CMSC",
+    "department": "Computer Science",
+    "credits": "3",
+    "description": "An introduction to fundamental geospatial objects and geometric algorithms for spatio-temporal data processing and analysis. Point data representation and analysis: spatial data models and data structures, algorithms for spatial queries, point clustering algorithms.  Surface and scalar field modeling, such as terrains: raster and triangle-based models (TINs), algorithms for building and querying TINs. Algorithms for natural and urban terrain analysis: morphology computation and visibility analysis. Applications to processing and analysis of  LiDAR (Light Detection And Ranging) data in the context of terrain reconstruction, urban modeling, forest management and bathymetry reconstruction for coastal data management. Road network computation and analysis: algorithms for route computation in road networks, and for road network reconstruction from GPS and satellite data.",
+    "grading_method": [
+      "Regular",
+      "Pass-Fail",
+      "Audit"
+    ],
+    "gen_ed": [],
+    "core": [],
+    "relationships": {
+      "coreqs": null,
+      "prereqs": "GEOG276; or a minimum grade of C- in CMSC330 and CMSC351; or permission of instructor.",
+      "formerly": "GEOG498I.",
+      "restrictions": null,
+      "additional_info": "Cross-listed with: GEOG470. Jointly offered with: GEOG770.",
+      "also_offered_as": null,
+      "credit_granted_for": "CMSC498Q, CMSC401, CMSC788I, GEOG470, GEOG498I, GEOG770, or GEOG788I."
+    },
+    "sections": [
+      "CMSC401-0101"
+    ]
+  },
+  {
+    "course_id": "CMSC411",
+    "semester": "202701",
+    "name": "Computer Systems Architecture",
+    "dept_id": "CMSC",
+    "department": "Computer Science",
+    "credits": "3",
+    "description": "Input/output processors and techniques. Intra-system communication, buses, caches. Addressing and memory hierarchies. Microprogramming, parallelism, and pipelining.",
+    "grading_method": [
+      "Regular"
+    ],
+    "gen_ed": [],
+    "core": [],
+    "relationships": {
+      "coreqs": null,
+      "prereqs": "Minimum grade of C- in CMSC330; or must be in the (Computer Science (Doctoral), Computer Science (Master's)) program.",
+      "formerly": null,
+      "restrictions": "Permission of CMNS-Computer Science department.",
+      "additional_info": null,
+      "also_offered_as": null,
+      "credit_granted_for": "ENEE446 or CMSC411."
+    },
+    "sections": [
+      "CMSC411-0101"
+    ]
+  },
+  {
+    "course_id": "CMSC412",
+    "semester": "202701",
+    "name": "Operating Systems",
+    "dept_id": "CMSC",
+    "department": "Computer Science",
+    "credits": "4",
+    "description": "A hands-on introduction to operating systems, including topics in: multiprogramming, communication and synchronization, memory management, IO subsystems, and resource scheduling polices. The laboratory component consists of constructing a small kernel, including functions for device IO, multi-tasking, and memory management.",
+    "grading_method": [
+      "Regular"
+    ],
+    "gen_ed": [],
+    "core": [],
+    "relationships": {
+      "coreqs": null,
+      "prereqs": "Minimum grade of C- in CMSC330 and CMSC351; and 1 course with a minimum grade of C- from (CMSC414, CMSC417, CMSC420, CMSC430, CMSC433, CMSC435, ENEE440, ENEE457).",
+      "formerly": null,
+      "restrictions": "Permission of CMNS-Computer Science department; or must be in one of the following programs (Computer Science (Master's); Computer Science (Doctoral)).",
+      "additional_info": null,
+      "also_offered_as": null,
+      "credit_granted_for": "CMSC412 or ENEE447."
+    },
+    "sections": [
+      "CMSC412-0101",
+      "CMSC412-0102"
+    ]
+  },
+  {
+    "course_id": "CMSC414",
+    "semester": "202701",
+    "name": "Computer and Network Security",
+    "dept_id": "CMSC",
+    "department": "Computer Science",
+    "credits": "3",
+    "description": "An introduction to the topic of security in the context of computer systems and networks. Identify, analyze, and solve network-related security problems in computer systems. Fundamentals of number theory, authentication, and encryption technologies, as well as the practical problems that have to be solved in order to make those technologies workable in a networked environment, particularly in the wide-area Internet environment.",
+    "grading_method": [
+      "Regular"
+    ],
+    "gen_ed": [],
+    "core": [],
+    "relationships": {
+      "coreqs": null,
+      "prereqs": "Minimum grade of C- in CMSC330 and CMSC351; or must be in the (Computer Science (Doctoral), Computer Science (Master's)) program.",
+      "formerly": null,
+      "restrictions": "Permission of CMNS-Computer Science department.",
+      "additional_info": null,
+      "also_offered_as": null,
+      "credit_granted_for": "CMSC414 or ENEE457."
+    },
+    "sections": [
+      "CMSC414-0101",
+      "CMSC414-0201",
+      "CMSC414-0301"
+    ]
+  },
+  {
+    "course_id": "CMSC416",
+    "semester": "202701",
+    "name": "Introduction to Parallel Computing",
+    "dept_id": "CMSC",
+    "department": "Computer Science",
+    "credits": "3",
+    "description": "Introduction to parallel computing. Topics include programming for shared memory and distributed memory parallel architectures, and fundamental issues in design, development, and performance analysis of parallel programs.",
+    "grading_method": [
+      "Regular"
+    ],
+    "gen_ed": [],
+    "core": [],
+    "relationships": {
+      "coreqs": null,
+      "prereqs": "Minimum grade of C- in CMSC330 and CMSC351; or permission of instructor.",
+      "formerly": "CMSC498X.",
+      "restrictions": "Permission of CMNS-Computer Science department.",
+      "additional_info": "Jointly offered with: CMSC616.",
+      "also_offered_as": null,
+      "credit_granted_for": "CMSC416, CMSC498X, CMSC616, or CMSC818X."
+    },
+    "sections": [
+      "CMSC416-0101",
+      "CMSC416-0201"
+    ]
+  },
+  {
+    "course_id": "CMSC417",
+    "semester": "202701",
+    "name": "Computer Networks",
+    "dept_id": "CMSC",
+    "department": "Computer Science",
+    "credits": "3",
+    "description": "Computer networks and architectures. The OSI model including discussion and examples of various network layers. A general introduction to existing network protocols. Communication protocol specification, analysis, and testing.",
+    "grading_method": [
+      "Regular"
+    ],
+    "gen_ed": [],
+    "core": [],
+    "relationships": {
+      "coreqs": null,
+      "prereqs": "Minimum grade of C- in CMSC351 and CMSC330; and permission of CMNS-Computer Science department.",
+      "formerly": null,
+      "restrictions": null,
+      "additional_info": "Or must be in the (Computer Science (Doctoral), Computer Science (Master's)) program.",
+      "also_offered_as": null,
+      "credit_granted_for": null
+    },
+    "sections": [
+      "CMSC417-0101"
+    ]
+  },
+  {
+    "course_id": "CMSC420",
+    "semester": "202701",
+    "name": "Advanced Data Structures",
+    "dept_id": "CMSC",
+    "department": "Computer Science",
+    "credits": "3",
+    "description": "Description, properties, and storage allocation functions of data structures including balanced binary trees, B-Trees, hash tables, skiplists, tries, KD-Trees and Quadtrees. Algorithms for manipulating structures. Applications from areas such as String Processing, Computer Graphics, Information Retrieval, Computer Networks, Computer Vision, and Operating Systems.",
+    "grading_method": [
+      "Regular"
+    ],
+    "gen_ed": [],
+    "core": [],
+    "relationships": {
+      "coreqs": null,
+      "prereqs": "Minimum grade of C- in CMSC351 and CMSC330; and permission of CMNS-Computer Science department.",
+      "formerly": null,
+      "restrictions": null,
+      "additional_info": "Or must be in the (Computer Science (Doctoral), Computer Science (Master's)) program.",
+      "also_offered_as": null,
+      "credit_granted_for": null
+    },
+    "sections": [
+      "CMSC420-0101",
+      "CMSC420-0201"
+    ]
+  },
+  {
+    "course_id": "CMSC421",
+    "semester": "202701",
+    "name": "Introduction to Artificial Intelligence",
+    "dept_id": "CMSC",
+    "department": "Computer Science",
+    "credits": "3",
+    "description": "Introduces a range of ideas and methods in AI, varying semester to semester but chosen largely from: automated heuristic search, planning, games, knowledge representation, logical and statistical inference, learning, natural language processing, vision, robotics, cognitive modeling, and intelligent agents. Programming projects will help students obtain a hands-on feel for various topics.",
+    "grading_method": [
+      "Regular"
+    ],
+    "gen_ed": [],
+    "core": [],
+    "relationships": {
+      "coreqs": null,
+      "prereqs": "Minimum grade of C- in CMSC351 and CMSC330; and permission of CMNS-Computer Science department.",
+      "formerly": null,
+      "restrictions": null,
+      "additional_info": "Or must be in the (Computer Science (Doctoral), Computer Science (Master's)) program.",
+      "also_offered_as": null,
+      "credit_granted_for": null
+    },
+    "sections": [
+      "CMSC421-0101",
+      "CMSC421-0201"
+    ]
+  },
+  {
+    "course_id": "CMSC422",
+    "semester": "202701",
+    "name": "Introduction to Machine Learning",
+    "dept_id": "CMSC",
+    "department": "Computer Science",
+    "credits": "3",
+    "description": "Machine Learning studies representations and algorithms that allow machines to improve their performance on a task from experience. This is a broad overview of existing methods for machine learning and an introduction to adaptive systems in general. Emphasis is given to practical aspects of machine learning and data mining.",
+    "grading_method": [
+      "Regular"
+    ],
+    "gen_ed": [],
+    "core": [],
+    "relationships": {
+      "coreqs": null,
+      "prereqs": "Minimum grade of C- in CMSC320, CMSC330, and CMSC351; and 1 course with a minimum grade of C- from (MATH240, MATH341, MATH461, ENEE290); and permission of CMNS-Computer Science department.",
+      "formerly": null,
+      "restrictions": null,
+      "additional_info": null,
+      "also_offered_as": null,
+      "credit_granted_for": "CMSC422 or CMSC498M."
+    },
+    "sections": [
+      "CMSC422-0101",
+      "CMSC422-0201",
+      "CMSC422-0301"
+    ]
+  },
+  {
+    "course_id": "CMSC423",
+    "semester": "202701",
+    "name": "Computational Genomics",
+    "dept_id": "CMSC",
+    "department": "Computer Science",
+    "credits": "3",
+    "description": "Computers have revolutionized modern biological research by enabling the management and analysis of the large amounts of data generated through high-throughput experiments. This course provides insight into some of the biological problems that can be addressed using computational methods and introduces the main data structures and algorithms used to solve problems related to biological sequences such as DNA, RNA, and proteins.  Many of the techniques taught in this course are applicable beyond the bioinformatics domain, as they are relevant to and commonly used in other areas of computer science. No knowledge of biology is required for this course.",
+    "grading_method": [
+      "Regular"
+    ],
+    "gen_ed": [],
+    "core": [],
+    "relationships": {
+      "coreqs": null,
+      "prereqs": "Minimum grade of C- in CMSC351 and CMSC330; and permission of CMNS-Computer Science department.",
+      "formerly": null,
+      "restrictions": null,
+      "additional_info": null,
+      "also_offered_as": null,
+      "credit_granted_for": null
+    },
+    "sections": [
+      "CMSC423-0101"
+    ]
+  },
+  {
+    "course_id": "CMSC424",
+    "semester": "202701",
+    "name": "Database Design",
+    "dept_id": "CMSC",
+    "department": "Computer Science",
+    "credits": "3",
+    "description": "Students are introduced to database systems and motivates the database approach as a mechanism for modeling the real world. An in-depth coverage of the relational model, logical database design, query languages, and other database concepts including query optimization, concurrency control; transaction management, and log based crash recovery. Distributed and Web database architectures are also discussed.",
+    "grading_method": [
+      "Regular"
+    ],
+    "gen_ed": [],
+    "core": [],
+    "relationships": {
+      "coreqs": null,
+      "prereqs": "Minimum grade of C- in CMSC351 and CMSC330; and permission of CMNS-Computer Science department.",
+      "formerly": null,
+      "restrictions": null,
+      "additional_info": "Or must be in the (Computer Science (Doctoral), Computer Science (Master's)) program.",
+      "also_offered_as": null,
+      "credit_granted_for": null
+    },
+    "sections": [
+      "CMSC424-0101"
+    ]
+  },
+  {
+    "course_id": "CMSC425",
+    "semester": "202701",
+    "name": "Game Programming",
+    "dept_id": "CMSC",
+    "department": "Computer Science",
+    "credits": "3",
+    "description": "An introduction to the principles and practice of computer game programming and design. This includes an introduction to game hardware and systems, the principles of game design, object and terrain modeling, game physics, artificial intelligence for games, networking for games, rendering and animation, and aural rendering. Course topics are reinforced through the design and implementation of a working computer game.",
+    "grading_method": [
+      "Regular"
+    ],
+    "gen_ed": [],
+    "core": [],
+    "relationships": {
+      "coreqs": null,
+      "prereqs": "Minimum grade of C- in CMSC330 and CMSC351.",
+      "formerly": null,
+      "restrictions": "Permission of CMNS-Computer Science department.",
+      "additional_info": null,
+      "also_offered_as": null,
+      "credit_granted_for": null
+    },
+    "sections": [
+      "CMSC425-0101"
+    ]
+  },
+  {
+    "course_id": "CMSC426",
+    "semester": "202701",
+    "name": "Computer Vision",
+    "dept_id": "CMSC",
+    "department": "Computer Science",
+    "credits": "3",
+    "description": "An introduction to basic concepts and techniques in computervision. This includes low-level operations such as image filtering and edge detection, 3D reconstruction of scenes using stereo and structure from motion, and object detection, recognition and classification.",
+    "grading_method": [
+      "Regular"
+    ],
+    "gen_ed": [],
+    "core": [],
+    "relationships": {
+      "coreqs": null,
+      "prereqs": "Minimum grade of C- in CMSC330 and CMSC351 and 1 course with a minimum grade of C- from (MATH240, MATH341, MATH461, ENEE290); or must be in the (Computer Science (Doctoral), Computer Science (Master's)) program; or permission of the instructor.",
+      "formerly": null,
+      "restrictions": "Permission of CMNS-Computer Science department.",
+      "additional_info": null,
+      "also_offered_as": null,
+      "credit_granted_for": null
+    },
+    "sections": [
+      "CMSC426-0101"
+    ]
+  },
+  {
+    "course_id": "CMSC427",
+    "semester": "202701",
+    "name": "Computer Graphics",
+    "dept_id": "CMSC",
+    "department": "Computer Science",
+    "credits": "3",
+    "description": "An introduction to 3D computer graphics, focusing on the underlying building blocks and algorithms for applications such as 3D computer games, and augmented and virtual reality (AR/VR). Covers the basics of 3D image generation and 3D modeling, with an emphasis on interactive applications. Discusses the representation of 3D geometry, 3D transformations, projections, rasterization, basics of color spaces, texturing and lighting models, as well as programming of modern Graphics Processing Units (GPUs). Includes programming projects where students build their own 3D rendering engine step-by-step.",
+    "grading_method": [
+      "Regular"
+    ],
+    "gen_ed": [],
+    "core": [],
+    "relationships": {
+      "coreqs": null,
+      "prereqs": "Minimum grade of C- in CMSC330 and CMSC351; 1 course with a minimum grade of C- from (MATH240, MATH341, MATH461, ENEE290).",
+      "formerly": null,
+      "restrictions": "Permission of CMNS-Computer Science department.",
+      "additional_info": null,
+      "also_offered_as": null,
+      "credit_granted_for": null
+    },
+    "sections": [
+      "CMSC427-0101"
+    ]
+  },
+  {
+    "course_id": "CMSC430",
+    "semester": "202701",
+    "name": "Introduction to Compilers",
+    "dept_id": "CMSC",
+    "department": "Computer Science",
+    "credits": "3",
+    "description": "Topics include lexical analysis, parsing, intermediate representations, program analysis, optimization, and code generation.",
+    "grading_method": [
+      "Regular"
+    ],
+    "gen_ed": [],
+    "core": [],
+    "relationships": {
+      "coreqs": null,
+      "prereqs": "Minimum grade of C- in CMSC330 and CMSC351; and permission of CMNS-Computer Science department.",
+      "formerly": null,
+      "restrictions": null,
+      "additional_info": "Or must be in the (Computer Science (Doctoral), Computer Science (Master's)) program.",
+      "also_offered_as": null,
+      "credit_granted_for": null
+    },
+    "sections": [
+      "CMSC430-0101"
+    ]
+  },
+  {
+    "course_id": "CMSC433",
+    "semester": "202701",
+    "name": "Programming Language Technologies and Paradigms",
+    "dept_id": "CMSC",
+    "department": "Computer Science",
+    "credits": "3",
+    "description": "Programming language technologies (e.g., object-oriented programming), their implementations and use in software design and implementation.",
+    "grading_method": [
+      "Regular"
+    ],
+    "gen_ed": [],
+    "core": [],
+    "relationships": {
+      "coreqs": null,
+      "prereqs": "Minimum grade of C- in CMSC330; or must be in the (Computer Science (Doctoral), Computer Science (Master's)) program.",
+      "formerly": null,
+      "restrictions": "Permission of CMNS-Computer Science department.",
+      "additional_info": null,
+      "also_offered_as": null,
+      "credit_granted_for": null
+    },
+    "sections": [
+      "CMSC433-0101"
+    ]
+  },
+  {
+    "course_id": "CMSC434",
+    "semester": "202701",
+    "name": "Introduction to Human-Computer Interaction",
+    "dept_id": "CMSC",
+    "department": "Computer Science",
+    "credits": "3",
+    "description": "Assess usability by quantitative and qualitative methods. Conduct task analyses, usability tests, expert reviews, and continuing assessments of working products by interviews, surveys, and logging. Apply design processes and guidelines to develop professional quality user interfaces. Build low-fidelity paper mockups, and a high-fidelity prototype using contemporary tools such as graphic editors and a graphical programming environment (eg: Visual Basic, Java).",
+    "grading_method": [
+      "Regular"
+    ],
+    "gen_ed": [],
+    "core": [],
+    "relationships": {
+      "coreqs": null,
+      "prereqs": "Minimum grade of C- in CMSC330 and CMSC351; and permission of CMNS-Computer Science department.",
+      "formerly": null,
+      "restrictions": null,
+      "additional_info": "Or must be in the (Computer Science (Doctoral), Computer Science (Master's)) program.",
+      "also_offered_as": null,
+      "credit_granted_for": null
+    },
+    "sections": [
+      "CMSC434-0101",
+      "CMSC434-0201",
+      "CMSC434-0301",
+      "CMSC434-0401"
+    ]
+  },
+  {
+    "course_id": "CMSC435",
+    "semester": "202701",
+    "name": "Software Engineering",
+    "dept_id": "CMSC",
+    "department": "Computer Science",
+    "credits": "3",
+    "description": "State-of-the-art techniques in software design and development. Laboratory experience in applying the techniques covered. Structured design, structured programming, top-down design and development, segmentation and modularization techniques, iterative enhancement, design and code inspection techniques, correctness, and chief-programmer teams. The development of a large software project.",
+    "grading_method": [
+      "Regular"
+    ],
+    "gen_ed": [],
+    "core": [],
+    "relationships": {
+      "coreqs": null,
+      "prereqs": "1 course with a minimum grade of C- from (CMSC412, CMSC417, CMSC420, CMSC430, CMSC433, ENEE447); and permission of CMNS-Computer Science department.",
+      "formerly": null,
+      "restrictions": null,
+      "additional_info": null,
+      "also_offered_as": null,
+      "credit_granted_for": null
+    },
+    "sections": [
+      "CMSC435-0101"
+    ]
+  },
+  {
+    "course_id": "CMSC436",
+    "semester": "202701",
+    "name": "Programming Handheld Systems",
+    "dept_id": "CMSC",
+    "department": "Computer Science",
+    "credits": "3",
+    "description": "Fundamental principles and concepts that underlie the programming of handheld systems, such as mobile phones, personal digital assistants, and tablet computers. Particular emphasis will be placed on concepts such as limited display size, power, memory and CPU speed; and new input modalities, where handheld systems differ substantially from non-handheld systems, and thus require special programming tools and approaches. Students will apply these concepts and principles in the context of an existing handset programming platform.",
+    "grading_method": [
+      "Regular"
+    ],
+    "gen_ed": [],
+    "core": [],
+    "relationships": {
+      "coreqs": null,
+      "prereqs": "Minimum grade of C- in CMSC330 and CMSC351; or must be in the (Computer Science (Doctoral), Computer Science (Master's)) program.",
+      "formerly": null,
+      "restrictions": "Permission of CMNS-Computer Science department.",
+      "additional_info": null,
+      "also_offered_as": null,
+      "credit_granted_for": null
+    },
+    "sections": [
+      "CMSC436-0101",
+      "CMSC436-0201"
+    ]
+  },
+  {
+    "course_id": "CMSC437",
+    "semester": "202701",
+    "name": "Introduction to Quantum Software Laboratory",
+    "dept_id": "CMSC",
+    "department": "Computer Science",
+    "credits": "3",
+    "description": "Introductory Programming/Software laboratory for quantum computing. Understand the existing programming tools for quantum computers and the characteristics of quantum hardware. Develop quantum application prototypes and tools to characterize and mitigate the limitations of quantum hardware.",
+    "grading_method": [
+      "Regular"
+    ],
+    "gen_ed": [],
+    "core": [],
+    "relationships": {
+      "coreqs": null,
+      "prereqs": "Minimum grade of C- in CMSC457 or PHYS467; and familiarity with basic programming, languages (e.",
+      "formerly": null,
+      "restrictions": "Permission of CMNS-Computer Science department.",
+      "additional_info": "g., Python).",
+      "also_offered_as": null,
+      "credit_granted_for": null
+    },
+    "sections": [
+      "CMSC437-0101"
+    ]
+  },
+  {
+    "course_id": "CMSC451",
+    "semester": "202701",
+    "name": "Design and Analysis of Computer Algorithms",
+    "dept_id": "CMSC",
+    "department": "Computer Science",
+    "credits": "3",
+    "description": "Fundamental techniques for designing efficient computer algorithms, proving their correctness, and analyzing their complexity. General topics include graph algorithms, basic algorithm design paradigms (such as greedy algorithms, divide-and-conquer, and dynamic programming), network flows, NP-completeness, and other selected topics in algorithms.",
+    "grading_method": [
+      "Regular"
+    ],
+    "gen_ed": [],
+    "core": [],
+    "relationships": {
+      "coreqs": null,
+      "prereqs": "Minimum grade of C- in CMSC351; and permission of CMNS-Computer Science department.",
+      "formerly": null,
+      "restrictions": null,
+      "additional_info": "Or must be in the (Computer Science (Doctoral), Computer Science (Master's)) program.",
+      "also_offered_as": null,
+      "credit_granted_for": null
+    },
+    "sections": [
+      "CMSC451-0101",
+      "CMSC451-0201"
+    ]
+  },
+  {
+    "course_id": "CMSC452",
+    "semester": "202701",
+    "name": "Elementary Theory of Computation",
+    "dept_id": "CMSC",
+    "department": "Computer Science",
+    "credits": "3",
+    "description": "Techniques are developed to determine the difficulty of a problem relative to a model of computation. Topics include Finite Automata, P, NP, decidability, undecidability, and communication complexity.",
+    "grading_method": [
+      "Regular"
+    ],
+    "gen_ed": [],
+    "core": [],
+    "relationships": {
+      "coreqs": null,
+      "prereqs": "Minimum grade of C- in CMSC351; and permission of CMNS-Computer Science department.",
+      "formerly": null,
+      "restrictions": null,
+      "additional_info": "Or must be in the (Computer Science (Doctoral), Computer Science (Master's)) program.",
+      "also_offered_as": null,
+      "credit_granted_for": null
+    },
+    "sections": [
+      "CMSC452-0101"
+    ]
+  },
+  {
+    "course_id": "CMSC454",
+    "semester": "202701",
+    "name": "Algorithms for Data Science",
+    "dept_id": "CMSC",
+    "department": "Computer Science",
+    "credits": "3",
+    "description": "Fundamental methods for processing a high volume of data. Methods include stream processing, locally sensitive hashing, web search methods, page rank computation, network and link analysis, dynamic graph algorithms as well as methods to handle high dimensional data/dimensionality reduction.",
+    "grading_method": [
+      "Regular"
+    ],
+    "gen_ed": [],
+    "core": [],
+    "relationships": {
+      "coreqs": null,
+      "prereqs": "Minimum grade of C- in CMSC330 and CMSC351.",
+      "formerly": null,
+      "restrictions": "Permission of CMSC-Computer Science department.",
+      "additional_info": null,
+      "also_offered_as": null,
+      "credit_granted_for": null
+    },
+    "sections": [
+      "CMSC454-0101"
+    ]
+  },
+  {
+    "course_id": "CMSC456",
+    "semester": "202701",
+    "name": "Cryptography",
+    "dept_id": "CMSC",
+    "department": "Computer Science",
+    "credits": "3",
+    "description": "The theory, application, and implementation of mathematical techniques used to secure modern communications. Topics include symmetric and public-key encryption, message integrity, hash functions, block-cipher design and analysis, number theory, and digital signatures.",
+    "grading_method": [
+      "Regular"
+    ],
+    "gen_ed": [],
+    "core": [],
+    "relationships": {
+      "coreqs": null,
+      "prereqs": "(CMSC106, CMSC131, or ENEE150; or equivalent programming experience); and (2 courses from (CMSC330, CMSC351, ENEE324, or ENEE382); or any one of these courses and a 400-level MATH course, or two 400-level MATH courses); and Permission of CMNS-Mathematics department or permission of instructor.",
+      "formerly": null,
+      "restrictions": null,
+      "additional_info": "Cross-listed with: MATH456, ENEE456.",
+      "also_offered_as": null,
+      "credit_granted_for": "MATH456, CMSC456 or ENEE456."
+    },
+    "sections": [
+      "CMSC456-0101",
+      "CMSC456-0201",
+      "CMSC456-0301"
+    ]
+  },
+  {
+    "course_id": "CMSC457",
+    "semester": "202701",
+    "name": "Introduction to Quantum Computing",
+    "dept_id": "CMSC",
+    "department": "Computer Science",
+    "credits": "3",
+    "description": "An introduction to the concept of a quantum computer, including algorithms that outperform classical computation and methods for performing quantum computation reliably in the presence of noise. As this is a multidisciplinary subject, the course will cover basic concepts in theoretical computer science and physics in addition to introducing core quantum computing topics. No previous background in quantum mechanics is required.",
+    "grading_method": [
+      "Regular"
+    ],
+    "gen_ed": [],
+    "core": [],
+    "relationships": {
+      "coreqs": null,
+      "prereqs": "1 course with a minimum grade of C- from (ENEE290, MATH240, MATH341, MATH461, MATH243); and 1 course with a minimum grade of C- from (CMSC351, PHYS313).",
+      "formerly": null,
+      "restrictions": null,
+      "additional_info": "Only Physics students may use MATH243 to satisfy the Linear Algebra prerequisite for CMSC/PHYS457.  Cross-listed with: PHYS457.  Cross-listed with PHYS457. Credit only granted for CMSC457 or PHYS457.",
+      "also_offered_as": null,
+      "credit_granted_for": "CMSC457 or PHYS457."
+    },
+    "sections": [
+      "CMSC457-0101"
+    ]
+  },
+  {
+    "course_id": "CMSC460",
+    "semester": "202701",
+    "name": "Computational Methods",
+    "dept_id": "CMSC",
+    "department": "Computer Science",
+    "credits": "3",
+    "description": "Basic computational methods for interpolation, least squares, approximation, numerical quadrature, numerical solution of polynomial and transcendental equations, systems of linear equations and initial value problems for ordinary differential equations. Emphasis on methods and their computational properties rather than their analytic aspects. Intended primarily for students in the physical and engineering sciences.",
+    "grading_method": [
+      "Regular",
+      "Pass-Fail"
+    ],
+    "gen_ed": [],
+    "core": [],
+    "relationships": {
+      "coreqs": null,
+      "prereqs": "1 course with a minimum grade of C- from (MATH240, MATH341, MATH461, ENEE290, MATH243); and 1 course with a minimum grade of C- from (MATH241, MATH340); and 1 course with a minimum grade of C- from (CMSC106, CMSC131); and 1 course with a minimum grade of C- from (MATH246, MATH341, ENEE290, MATH243).",
+      "formerly": null,
+      "restrictions": null,
+      "additional_info": "Cross-listed with: AMSC460.",
+      "also_offered_as": null,
+      "credit_granted_for": "AMSC460, AMSC466, CMSC460, or CMSC466."
+    },
+    "sections": [
+      "CMSC460-0101",
+      "CMSC460-0201",
+      "CMSC460-0301",
+      "CMSC460-0401"
+    ]
+  },
+  {
+    "course_id": "CMSC466",
+    "semester": "202701",
+    "name": "Introduction to Numerical Analysis I",
+    "dept_id": "CMSC",
+    "department": "Computer Science",
+    "credits": "3",
+    "description": "Floating point computations, direct methods for linear systems, interpolation, solution of nonlinear equations.",
+    "grading_method": [
+      "Regular",
+      "Pass-Fail"
+    ],
+    "gen_ed": [],
+    "core": [],
+    "relationships": {
+      "coreqs": null,
+      "prereqs": "1 course with a minimum grade of C- from (CMSC106, CMSC131); and minimum grade of C- in MATH410.",
+      "formerly": null,
+      "restrictions": null,
+      "additional_info": "Cross-listed with: AMSC466.",
+      "also_offered_as": null,
+      "credit_granted_for": "AMSC460, CMSC460, AMSC466, or CMSC466."
+    },
+    "sections": [
+      "CMSC466-0101"
+    ]
+  },
+  {
+    "course_id": "CMSC472",
+    "semester": "202701",
+    "name": "Introduction to Deep Learning",
+    "dept_id": "CMSC",
+    "department": "Computer Science",
+    "credits": "3",
+    "description": "An introduction to deep learning, a machine learning technique, as well as its applications to a variety of domains. Provides a broad overview of deep learning concepts including neural networks, convolutional neural networks, recurrent neural networks, generative models, and deep reinforcement learning, and an intuitive introduction to basics of machine learning such as simple models, learning paradigms, optimization, overfitting, importance of data, and training caveats.",
+    "grading_method": [
+      "Regular"
+    ],
+    "gen_ed": [],
+    "core": [],
+    "relationships": {
+      "coreqs": null,
+      "prereqs": "Minimum grade of C- or higher in CMSC330 and CMSC351; and 1 course with a minimum grade of C- or higher from (MATH240, MATH341, MATH461, ENEE290).",
+      "formerly": null,
+      "restrictions": "Permission of the CMNS-Computer Science department.",
+      "additional_info": "Or must be in the (Computer Science (Doctoral), Computer Science (Master's) program.",
+      "also_offered_as": null,
+      "credit_granted_for": null
+    },
+    "sections": [
+      "CMSC472-0101"
+    ]
+  },
+  {
+    "course_id": "CMSC475",
+    "semester": "202701",
+    "name": "Combinatorics and Graph Theory",
+    "dept_id": "CMSC",
+    "department": "Computer Science",
+    "credits": "3",
+    "description": "General enumeration methods, difference equations, generating functions. Elements of graph theory, matrix representations of graphs, applications of graph theory to transport networks, matching theory and graphical algorithms.",
+    "grading_method": [
+      "Regular"
+    ],
+    "gen_ed": [],
+    "core": [],
+    "relationships": {
+      "coreqs": null,
+      "prereqs": "1 course with a minimum grade of C- from (MATH240, MATH341, MATH461, ENEE290, MATH243); and 1 course with a minimum grade of C- from (MATH241, MATH340); and 1 course with a minimum grade of C- from (MATH310, CMSC250).",
+      "formerly": null,
+      "restrictions": null,
+      "additional_info": "Cross-listed with: MATH475.",
+      "also_offered_as": null,
+      "credit_granted_for": "MATH475 or CMSC475."
+    },
+    "sections": [
+      "CMSC475-0101"
+    ]
+  },
+  {
+    "course_id": "CMSC476",
+    "semester": "202701",
+    "name": "Capstone in Artificial Intelligence",
+    "dept_id": "CMSC",
+    "department": "Computer Science",
+    "credits": "3",
+    "description": "Semester-long project course in which each student will identify and carry out a project related to the broad area of Artificial Intelligence, with the goal of working on a research project/paper or a software tool that may benefit the society.",
+    "grading_method": [
+      "Regular"
+    ],
+    "gen_ed": [],
+    "core": [],
+    "relationships": {
+      "coreqs": null,
+      "prereqs": null,
+      "formerly": null,
+      "restrictions": null,
+      "additional_info": "If students complete both CMSC473 and CMSC476, only one course will count towards the CS major. Pre-requisite: Minimum grade of C- in CMSC421 or CMSC422; and/or permission of CMNS-Computer Science department; or must be in the Computer Science graduate program. Jointly offered with: CMSC676.",
+      "also_offered_as": null,
+      "credit_granted_for": "CMSC476 or CMSC676."
+    },
+    "sections": [
+      "CMSC476-0101"
+    ]
+  },
+  {
+    "course_id": "CMSC477",
+    "semester": "202701",
+    "name": "Robotics Perception and Planning",
+    "dept_id": "CMSC",
+    "department": "Computer Science",
+    "credits": "3",
+    "description": "A hands-on introduction to perception and planning for robotics, including rigid body transformations and rotations, dynamics and control of mobile robots/drones, graph based and sampling based planning algorithms, Bayseian and Kalman filtering, camera models and calibration, projective geometry, visual features, optical flow, pose estimation, RANSAC and Hough transform, structure from motion, visual odometry, machine learning basics, visual recognition and learning.",
+    "grading_method": [
+      "Regular"
+    ],
+    "gen_ed": [],
+    "core": [],
+    "relationships": {
+      "coreqs": null,
+      "prereqs": "1 course from (MATH240, MATH243, MATH341, MATH461, ENEE290); and (ENEE467 or CMSC420).",
+      "formerly": null,
+      "restrictions": "Must be in the Robotics and Autonomous Systems minor; and permission of Computer Science department.",
+      "additional_info": "Students in the Robotics and Autonomous Systems minor should take ENEE467 as a prerequisite; Computer Science students not in the minor should take CMSC420.    Only Engineering students may use ENEE290 or MATH243 to satisfy the Linear Algebra prerequisite for CMSC477.",
+      "also_offered_as": null,
+      "credit_granted_for": null
+    },
+    "sections": [
+      "CMSC477-0101",
+      "CMSC477-0102"
+    ]
+  },
+  {
+    "course_id": "CMSC498A",
+    "semester": "202701",
+    "name": "Selected Topics in Computer Science",
+    "dept_id": "CMSC",
+    "department": "Computer Science",
+    "credits": "1",
+    "description": "Up to 3 additional research credits completed beyond the first 3 will be included in the total earned credits and GPA calculation for the degree as general electives. An individualized course designed to allow a student or students to pursue a selected topic not taught as a part of the regular course offerings under the supervision of a Computer Science faculty member. Credit according to work completed.",
+    "grading_method": [
+      "Regular"
+    ],
+    "gen_ed": [],
+    "core": [],
+    "relationships": {
+      "coreqs": null,
+      "prereqs": "A minimum grade of C- or higher in CMSC330 and CMSC351 Additional Information: A maximum of 3 credits of any version can be applied to the Computer Science major as an upper level elective.",
+      "formerly": null,
+      "restrictions": null,
+      "additional_info": null,
+      "also_offered_as": null,
+      "credit_granted_for": null
+    },
+    "sections": []
+  },
+  {
+    "course_id": "CMSC498E",
+    "semester": "202701",
+    "name": "Selected Topics in Computer Science; Robotics",
+    "dept_id": "CMSC",
+    "department": "Computer Science",
+    "credits": "3",
+    "description": "PREREQUISITES: Minimum grade C- in CMSC330 and CMSC351 and 1 course with  a minimum grade of C- from (MATH240, MATH341, MATH461); and permission of CMNS-Computer Science Department. In this course, we will give an overview on fundamental components of robotic systems, including the sensing and actuation, control and modeling of motion and perception, dynamics and kinematics, motion planning and manipulation of robots. Students will learn about implementation of basic simulation programs that produce interesting results and verify its correctness. The goal of this class is to get students an appreciation of computational methods and engineering issuesfor modeling robots. We will discuss various considerations and tradeoffs used in designing various methodologies (e.g., time, space, robustness, and generality). This will include data structures, algorithms, computational methods, simulation techniques, runtime complexity, system implementation and integration, in the context of multi-disciplinary design.",
+    "grading_method": [
+      "Regular"
+    ],
+    "gen_ed": [],
+    "core": [],
+    "relationships": {
+      "coreqs": null,
+      "prereqs": null,
+      "formerly": null,
+      "restrictions": null,
+      "additional_info": null,
+      "also_offered_as": null,
+      "credit_granted_for": null
+    },
+    "sections": [
+      "CMSC498E-0101"
+    ]
+  },
+  {
+    "course_id": "CMSC498N",
+    "semester": "202701",
+    "name": "Selected Topics in Computer Science; The Science of Scams",
+    "dept_id": "CMSC",
+    "department": "Computer Science",
+    "credits": "3",
+    "description": "Prerequisites: Minimum grade of C- in CMSC351 and CMSC330; and permission of CMNS-Computer Science department. An interdisciplinary examination of scams and online fraud, and how to defend against them. Topics include: the psychology of persuasion, the criminal enterprises running scams at industrial scale, the money-laundering pipelines, the legal gaps that let scammers evade justice, and the technology of modern fraud, from domain impersonation to AI voice cloning. Projects emphasize hands-on work with simulated scams.",
+    "grading_method": [
+      "Regular"
+    ],
+    "gen_ed": [],
+    "core": [],
+    "relationships": {
+      "coreqs": null,
+      "prereqs": null,
+      "formerly": null,
+      "restrictions": null,
+      "additional_info": null,
+      "also_offered_as": null,
+      "credit_granted_for": null
+    },
+    "sections": [
+      "CMSC498N-0101"
+    ]
+  },
+  {
+    "course_id": "CMSC498P",
+    "semester": "202701",
+    "name": "Selected Topics in Computer Science; Generative AI",
+    "dept_id": "CMSC",
+    "department": "Computer Science",
+    "credits": "3",
+    "description": "PREREQUISITES: Minimum grade of C- in CMSC330 and CMSC351; and 1 course with a minimum grade of C- from (MATH240, MATH341, MATH461, ENEE290); and 1 course with a minimum grade of C- in STAT400; or permission of instructor; and permission of CMNS-Computer Science Department. Introduces concepts, formulations, and applications of deep generative models for images, video, geometry, and text, including large language models. Covers scenarios mainly in computer vision and related areas such as robotics, biology, and language.",
+    "grading_method": [
+      "Regular"
+    ],
+    "gen_ed": [],
+    "core": [],
+    "relationships": {
+      "coreqs": null,
+      "prereqs": null,
+      "formerly": null,
+      "restrictions": null,
+      "additional_info": null,
+      "also_offered_as": null,
+      "credit_granted_for": null
+    },
+    "sections": [
+      "CMSC498P-0101"
+    ]
+  },
+  {
+    "course_id": "CMSC498W",
+    "semester": "202701",
+    "name": "Selected Topics in Computer Science; Economics and Computation",
+    "dept_id": "CMSC",
+    "department": "Computer Science",
+    "credits": "3",
+    "description": "Economics and Computation explores the interaction between the disciplines of economics and computer science. In one direction, we will see how computational thinking gives a new perspective on areas of economic theory such as game theory, mechanism design, and social choice. In the other direction, we will discuss how economic approaches can address timely questions in computer science and artificial intelligence.",
+    "grading_method": [
+      "Regular"
+    ],
+    "gen_ed": [],
+    "core": [],
+    "relationships": {
+      "coreqs": null,
+      "prereqs": "Minimum grade of C- in CMSC351; and permission of CMNS-Computer Science Department.",
+      "formerly": null,
+      "restrictions": null,
+      "additional_info": null,
+      "also_offered_as": null,
+      "credit_granted_for": null
+    },
+    "sections": [
+      "CMSC498W-0101"
+    ]
+  },
+  {
+    "course_id": "CMSC498Y",
+    "semester": "202701",
+    "name": "Selected Topics in Computer Science; Statistical Inference and Machine Learning Methods for Genomics Data",
+    "dept_id": "CMSC",
+    "department": "Computer Science",
+    "credits": "3",
+    "description": "PREREQUISITES: Minimum grade of C- in CMSC351 and minimum grade of C- in  any STAT400-level course; or DATA400; or ENEE324. Covers core concepts in statistical modeling and machine learning through applications in genomics. Students will learn fundamental approaches including hidden Markov models, neural networks, and transformers, whileexploring how these techniques are applied to biological predictionproblems. Topics include protein family prediction,RNA secondary structure prediction, protein structure prediction, and protein languagemodels. Particular emphasis will be placed on the full machine learning workflow, including data curation, model training, and evaluation using both general and domain-specific metrics. No prior knowledge of biology is required.",
+    "grading_method": [
+      "Regular"
+    ],
+    "gen_ed": [],
+    "core": [],
+    "relationships": {
+      "coreqs": null,
+      "prereqs": null,
+      "formerly": null,
+      "restrictions": null,
+      "additional_info": null,
+      "also_offered_as": null,
+      "credit_granted_for": null
+    },
+    "sections": [
+      "CMSC498Y-0101"
+    ]
+  },
+  {
+    "course_id": "CMSC499A",
+    "semester": "202701",
+    "name": "Independent Undergraduate Research",
+    "dept_id": "CMSC",
+    "department": "Computer Science",
+    "credits": "1",
+    "description": "Up to 3 additional research credits completed beyond the first 3 will be included in the total earned credits and GPA calculation for the degree as general electives. Students are provided with an opportunity to participate in a computer science research project under the guidance of a faculty advisor. Format varies. Students and supervising faculty member will agree to a research plan which must be approved by the department. As part of each research plan, students should produce a final paper delineating their contribution to the field.",
+    "grading_method": [
+      "Regular"
+    ],
+    "gen_ed": [],
+    "core": [],
+    "relationships": {
+      "coreqs": null,
+      "prereqs": "A minimum grade of C- or higher in CMSC330 and CMSC351 Additional Information: A maximum of 3 credits of any version can be applied to the Computer Science major as an upper level elective.",
+      "formerly": null,
+      "restrictions": null,
+      "additional_info": null,
+      "also_offered_as": null,
+      "credit_granted_for": null
+    },
+    "sections": []
+  },
+  {
+    "course_id": "CMSC616",
+    "semester": "202701",
+    "name": "Foundations of Parallel Computing",
+    "dept_id": "CMSC",
+    "department": "Computer Science",
+    "credits": "3",
+    "description": "Covers the foundations of parallel computing. Topics include programming for shared memory and distributed memory parallel architectures, and fundamental issues in design, development and analysis of parallel programs.",
+    "grading_method": [
+      "Regular",
+      "Audit"
+    ],
+    "gen_ed": [],
+    "core": [],
+    "relationships": {
+      "coreqs": null,
+      "prereqs": "CMSC411 and CMSC412; or permission of instructor.",
+      "formerly": "CMSC818X.",
+      "restrictions": "Must be in the Computer Science or Applied Mathematics and Scientific Computation master's or doctoral programs.",
+      "additional_info": null,
+      "also_offered_as": null,
+      "credit_granted_for": "CMSC616 or CMSC818X."
+    },
+    "sections": [
+      "CMSC616-0101",
+      "CMSC616-PJ01"
+    ]
+  },
+  {
+    "course_id": "CMSC624",
+    "semester": "202701",
+    "name": "Database System Architecture and Implementation",
+    "dept_id": "CMSC",
+    "department": "Computer Science",
+    "credits": "3",
+    "description": "In-depth overview of database architectures--both the mainstream traditional architecture and more modern architectures that are especially prevalent in cloud implementations. Topics include different architectural choices for different application spaces and the tradeoffs inherent in choices and building different parts of database systems.",
+    "grading_method": [
+      "Regular"
+    ],
+    "gen_ed": [],
+    "core": [],
+    "relationships": {
+      "coreqs": null,
+      "prereqs": null,
+      "formerly": "CMSC828N.",
+      "restrictions": null,
+      "additional_info": "Students must have prior coursework similar to the content offered in undergraduate course CMSC424.   Must be in the Computer Science Master's or Doctoral program; or permission of the instructor.",
+      "also_offered_as": null,
+      "credit_granted_for": "CMSC624 or CMSC828N."
+    },
+    "sections": [
+      "CMSC624-0101",
+      "CMSC624-PJ01"
+    ]
+  },
+  {
+    "course_id": "CMSC661",
+    "semester": "202701",
+    "name": "Scientific Computing II",
+    "dept_id": "CMSC",
+    "department": "Computer Science",
+    "credits": "3",
+    "description": "Numerical methods for solving ordinary and partial differential equations (elliptic, parabolic, hyperbolic, and dispersive): motivation, analysis, and implementation. Finite difference methods, finite element methods, Fourier and Chebyshev spectral methods, and meshless methods.",
+    "grading_method": [
+      "Regular"
+    ],
+    "gen_ed": [],
+    "core": [],
+    "relationships": {
+      "coreqs": null,
+      "prereqs": null,
+      "formerly": null,
+      "restrictions": null,
+      "additional_info": "Must have knowledge of Matlab or Python. Cross-listed with: AMSC661.   Must have basic knowledge of ordinary and partial differential equations similar to the content offered in undergraduate courses MATH246 and MATH462.Must be in the Computer Science Master's or Doctoral program; or permission of the instructor.",
+      "also_offered_as": null,
+      "credit_granted_for": "AMSC661 or CMSC661."
+    },
+    "sections": [
+      "CMSC661-0101",
+      "CMSC661-PJ01"
+    ]
+  },
+  {
+    "course_id": "CMSC663",
+    "semester": "202701",
+    "name": "Advanced Scientific Computing I",
+    "dept_id": "CMSC",
+    "department": "Computer Science",
+    "credits": "3",
+    "description": "In the sequence Advanced Scientific Computing I & Advanced Scientific Computing II, (CMSC663/CMSC663 and AMSC664/CMSC664, respectively) students work on a year-long individual project to develop software for a scientific task in a high performance computing environment. Lectures will be given on available computational environments, code development, implementation of parallel algorithms.",
+    "grading_method": [
+      "Regular",
+      "Sat-Fail"
+    ],
+    "gen_ed": [],
+    "core": [],
+    "relationships": {
+      "coreqs": null,
+      "prereqs": "AMSC660 or CMSC660; and (AMSC661 or CMSC661).",
+      "formerly": null,
+      "restrictions": "Permission of instructor.",
+      "additional_info": "Cross-listed with: AMSC663.",
+      "also_offered_as": null,
+      "credit_granted_for": "AMSC663 or CMSC663."
+    },
+    "sections": [
+      "CMSC663-0101"
+    ]
+  },
+  {
+    "course_id": "CMSC676",
+    "semester": "202701",
+    "name": "Capstone in Artificial Intelligence",
+    "dept_id": "CMSC",
+    "department": "Computer Science",
+    "credits": "3",
+    "description": "Semester-long project course in which each student will identify and carry out a project related to the broad area of Artificial Intelligence, with the goal of working on a research project/paper or a software tool that may benefit the society.",
+    "grading_method": [
+      "Regular",
+      "Audit"
+    ],
+    "gen_ed": [],
+    "core": [],
+    "relationships": {
+      "coreqs": null,
+      "prereqs": null,
+      "formerly": null,
+      "restrictions": null,
+      "additional_info": "Only one of CMSC673 and CMSC676 may be counted toward Computer Science degree requirements. Recommended: Minimum grade of C- in CMSC421 or CMSC422. Jointly offered with: CMSC476.",
+      "also_offered_as": null,
+      "credit_granted_for": "CMSC476 or CMSC676."
+    },
+    "sections": [
+      "CMSC676-0101",
+      "CMSC676-PJ01"
+    ]
+  },
+  {
+    "course_id": "CMSC711",
+    "semester": "202701",
+    "name": "Computer Networks",
+    "dept_id": "CMSC",
+    "department": "Computer Science",
+    "credits": "3",
+    "description": "Priciples, design, and performance evaluation of computer networks. Network architectures including the ISO model and local area networks (LANs). Communication protocols and network topology.",
+    "grading_method": [
+      "Regular"
+    ],
+    "gen_ed": [],
+    "core": [],
+    "relationships": {
+      "coreqs": null,
+      "prereqs": null,
+      "formerly": null,
+      "restrictions": null,
+      "additional_info": "Students must have prior coursework similar to the content offered in undergraduate course CMSC412. Must be in the Computer Science Master's or Doctoral program; or permission of the instructor.",
+      "also_offered_as": null,
+      "credit_granted_for": null
+    },
+    "sections": [
+      "CMSC711-0101",
+      "CMSC711-PJ01"
+    ]
+  },
+  {
+    "course_id": "CMSC714",
+    "semester": "202701",
+    "name": "High Performance Computing Systems",
+    "dept_id": "CMSC",
+    "department": "Computer Science",
+    "credits": "3",
+    "description": "Slected topics in high-performance systems, including contemporary architectures, interconnection topologies, shared memory and message-passing systems, multi-threaded kernels, latency avoidance and hiding techniques, methods for data and workload partitioning performance profiling, debugging.",
+    "grading_method": [
+      "Regular"
+    ],
+    "gen_ed": [],
+    "core": [],
+    "relationships": {
+      "coreqs": null,
+      "prereqs": null,
+      "formerly": null,
+      "restrictions": null,
+      "additional_info": "Students must have prior coursework similar to the content offered in undergraduate courses CMSC411 and CMSC412. Must be in the Computer Science Master's or Doctoral program; or permission of the instructor.",
+      "also_offered_as": null,
+      "credit_granted_for": null
+    },
+    "sections": [
+      "CMSC714-0101",
+      "CMSC714-PJ01"
+    ]
+  },
+  {
+    "course_id": "CMSC734",
+    "semester": "202701",
+    "name": "Information  Visualization",
+    "dept_id": "CMSC",
+    "department": "Computer Science",
+    "credits": "3",
+    "description": "Information visualization defined in relation to graphics, scientific visualization, databases, data mining, and human-computer interaction. Visualizations for dimensional, temporal, hierarchical and network data. Examines design alternatives, algorithms and data structures, coordinated views, and human factors evaluations of efficacy.",
+    "grading_method": [
+      "Regular"
+    ],
+    "gen_ed": [],
+    "core": [],
+    "relationships": {
+      "coreqs": null,
+      "prereqs": null,
+      "formerly": null,
+      "restrictions": null,
+      "additional_info": "Students must have prior coursework similar to the content offered in undergraduate course CMSC434. Must be in the Computer Science Master's or Doctoral program; or permission of the instructor.",
+      "also_offered_as": null,
+      "credit_granted_for": null
+    },
+    "sections": [
+      "CMSC734-0101",
+      "CMSC734-PJ01"
+    ]
+  },
+  {
+    "course_id": "CMSC756",
+    "semester": "202701",
+    "name": "Robotics",
+    "dept_id": "CMSC",
+    "department": "Computer Science",
+    "credits": "3",
+    "description": "Overview on fundamental components of robotic systems, including the sensing and actuation, control and modeling of motion and perception, dynamics and kinematics, motion planning and manipulation of robots.",
+    "grading_method": [
+      "Regular"
+    ],
+    "gen_ed": [],
+    "core": [],
+    "relationships": {
+      "coreqs": null,
+      "prereqs": null,
+      "formerly": "CMSC818N.",
+      "restrictions": "Must be in the Computer Science Master's or Doctoral programs.",
+      "additional_info": "Students must have prior coursework similar to the content offered in undergraduate courses CMSC420, CMSC106, CMSC466, and MATH240.    Cross-listed with ENEE759R. Credit granted only for CMSC756 or ENEE759R. Must be in the Computer Science Master's or Doctoral program; or permission of the instructor.",
+      "also_offered_as": null,
+      "credit_granted_for": "CMSC818N or CMSC756."
+    },
+    "sections": [
+      "CMSC756-0101",
+      "CMSC756-PJ01"
+    ]
+  },
+  {
+    "course_id": "CMSC764",
+    "semester": "202701",
+    "name": "Advanced Numerical Optimization",
+    "dept_id": "CMSC",
+    "department": "Computer Science",
+    "credits": "3",
+    "description": "Modern numerical methods for solving unconstrained and constrained nonlinear optimization problems in finite dimensions. Design of computational algorithms and the analysis of their properties.",
+    "grading_method": [
+      "Regular"
+    ],
+    "gen_ed": [],
+    "core": [],
+    "relationships": {
+      "coreqs": null,
+      "prereqs": "MATH410 or equivalent; or permission of instructor.",
+      "formerly": null,
+      "restrictions": null,
+      "additional_info": "Must be in the Computer Science Master's or Doctoral program; or permission of the instructor.",
+      "also_offered_as": null,
+      "credit_granted_for": "AMSC607, AMSC764, or CMSC764."
+    },
+    "sections": [
+      "CMSC764-0101",
+      "CMSC764-PJ01"
+    ]
+  },
+  {
+    "course_id": "CMSC798",
+    "semester": "202701",
+    "name": "Master's Non-Thesis Research",
+    "dept_id": "CMSC",
+    "department": "Computer Science",
+    "credits": "1",
+    "description": "",
+    "grading_method": [
+      "Regular"
+    ],
+    "gen_ed": [],
+    "core": [],
+    "relationships": {
+      "coreqs": null,
+      "prereqs": null,
+      "formerly": null,
+      "restrictions": null,
+      "additional_info": null,
+      "also_offered_as": null,
+      "credit_granted_for": null
+    },
+    "sections": []
+  },
+  {
+    "course_id": "CMSC799",
+    "semester": "202701",
+    "name": "Master's Thesis Research",
+    "dept_id": "CMSC",
+    "department": "Computer Science",
+    "credits": "1",
+    "description": "",
+    "grading_method": [
+      "Sat-Fail"
+    ],
+    "gen_ed": [],
+    "core": [],
+    "relationships": {
+      "coreqs": null,
+      "prereqs": null,
+      "formerly": null,
+      "restrictions": null,
+      "additional_info": null,
+      "also_offered_as": null,
+      "credit_granted_for": null
+    },
+    "sections": []
+  },
+  {
+    "course_id": "CMSC800",
+    "semester": "202701",
+    "name": "How to Conduct Great Research",
+    "dept_id": "CMSC",
+    "department": "Computer Science",
+    "credits": "1",
+    "description": "Develop research skills so as to promote high quality and high impact.",
+    "grading_method": [
+      "Sat-Fail"
+    ],
+    "gen_ed": [],
+    "core": [],
+    "relationships": {
+      "coreqs": null,
+      "prereqs": null,
+      "formerly": "CMSC798F.",
+      "restrictions": "Must be in the Computer Science doctoral program.",
+      "additional_info": null,
+      "also_offered_as": null,
+      "credit_granted_for": "CMSC798F or CMSC800."
+    },
+    "sections": [
+      "CMSC800-0101"
+    ]
+  },
+  {
+    "course_id": "CMSC818C",
+    "semester": "202701",
+    "name": "Advanced Topics in Computer Systems; Verified Systems Programming with Proof Agents",
+    "dept_id": "CMSC",
+    "department": "Computer Science",
+    "credits": "3",
+    "description": "Must be in the Computer Science Master's or Doctoral program; or permission of the instructor. This course explores the design and implementation of mechanically verif ied systems software, including operating systems, compilers, and virtua l machines. The course combines foundations from program verification, t heorem proving, and systems programming with emerging AI-assisted workfl ows that pair proof assistants with coding assistants. Students will stu dy representative verified systems, evaluate current tools, and gain han ds-on experience specifying, implementing, and proving correctness prope rties of systems code.",
+    "grading_method": [
+      "Regular"
+    ],
+    "gen_ed": [],
+    "core": [],
+    "relationships": {
+      "coreqs": null,
+      "prereqs": null,
+      "formerly": null,
+      "restrictions": null,
+      "additional_info": null,
+      "also_offered_as": null,
+      "credit_granted_for": null
+    },
+    "sections": [
+      "CMSC818C-0101",
+      "CMSC818C-PJ01"
+    ]
+  },
+  {
+    "course_id": "CMSC818T",
+    "semester": "202701",
+    "name": "Advanced Topics in Computer Systems; Applied Cryptographic Systems and Privacy Enhancing Technologies",
+    "dept_id": "CMSC",
+    "department": "Computer Science",
+    "credits": "3",
+    "description": "Must be in the Computer Science Master's or Doctoral program; or permission of the instructor. The course is a seminar structured around selected papers and a course project on advanced cryptographic systems. This will cover systems for privacy-preserving analytics, private information retrieval, encrypted messaging and moderation, privacy-preserving payments, and identity systems and anonymous credentials. This course is intended for computer science graduate students and advanced undergraduates with an interest in the area. Undergraduates should have taken a previous security or cryptography class.",
+    "grading_method": [
+      "Regular"
+    ],
+    "gen_ed": [],
+    "core": [],
+    "relationships": {
+      "coreqs": null,
+      "prereqs": null,
+      "formerly": null,
+      "restrictions": null,
+      "additional_info": null,
+      "also_offered_as": null,
+      "credit_granted_for": null
+    },
+    "sections": [
+      "CMSC818T-0101",
+      "CMSC818T-PJ01"
+    ]
+  },
+  {
+    "course_id": "CMSC818Y",
+    "semester": "202701",
+    "name": "Advanced Topics in Computer Systems",
+    "dept_id": "CMSC",
+    "department": "Computer Science",
+    "credits": "3",
+    "description": "",
+    "grading_method": [
+      "Regular"
+    ],
+    "gen_ed": [],
+    "core": [],
+    "relationships": {
+      "coreqs": null,
+      "prereqs": null,
+      "formerly": null,
+      "restrictions": null,
+      "additional_info": null,
+      "also_offered_as": null,
+      "credit_granted_for": null
+    },
+    "sections": []
+  },
+  {
+    "course_id": "CMSC828C",
+    "semester": "202701",
+    "name": "Advanced Topics in Information Processing; Statistical Pattern Recognition",
+    "dept_id": "CMSC",
+    "department": "Computer Science",
+    "credits": "3",
+    "description": "Cross-listed with ENEE633. Credit will be only granted for CMSC828C or ENEE633. Must be in the Computer Science Master's or Doctoral program; or permission of the instructor. The goal is to introduce mathematical pattern analysis and recognition. Emphasis is given to parametric and non-parametric statistical pattern recognition methods and clustering with applications to speech, image and video recognition.",
+    "grading_method": [
+      "Regular"
+    ],
+    "gen_ed": [],
+    "core": [],
+    "relationships": {
+      "coreqs": "ENEE620; or permission of instructor.",
+      "prereqs": "MATH461; or students who have taken courses with comparable content may contact the department; or permission of instructor.",
+      "formerly": null,
+      "restrictions": null,
+      "additional_info": null,
+      "also_offered_as": null,
+      "credit_granted_for": null
+    },
+    "sections": [
+      "CMSC828C-0101"
+    ]
+  },
+  {
+    "course_id": "CMSC828D",
+    "semester": "202701",
+    "name": "Advanced Topics in Information Processing; Large Language Models and AI Agents: Foundations and Recent  Advances",
+    "dept_id": "CMSC",
+    "department": "Computer Science",
+    "credits": "3",
+    "description": "The course explores recent and emerging research directions in large language models, from their foundations and training methods to their deployment as autonomous agents. Topics span model foundations (model architecture, optimizer) and scaling laws, test-time reasoning, efficient inference, and self-improving agent systems. The course emphasizes critical evaluation of recent findings, connections between empirical advances and theoretical understanding, and the exploration of new research questions in the field.",
+    "grading_method": [
+      "Regular"
+    ],
+    "gen_ed": [],
+    "core": [],
+    "relationships": {
+      "coreqs": null,
+      "prereqs": null,
+      "formerly": null,
+      "restrictions": null,
+      "additional_info": null,
+      "also_offered_as": null,
+      "credit_granted_for": null
+    },
+    "sections": [
+      "CMSC828D-0101",
+      "CMSC828D-PJ01"
+    ]
+  },
+  {
+    "course_id": "CMSC828J",
+    "semester": "202701",
+    "name": "Advanced Topics in Information Processing",
+    "dept_id": "CMSC",
+    "department": "Computer Science",
+    "credits": "3",
+    "description": "",
+    "grading_method": [
+      "Regular"
+    ],
+    "gen_ed": [],
+    "core": [],
+    "relationships": {
+      "coreqs": null,
+      "prereqs": null,
+      "formerly": null,
+      "restrictions": null,
+      "additional_info": null,
+      "also_offered_as": null,
+      "credit_granted_for": null
+    },
+    "sections": [
+      "CMSC828J-0101",
+      "CMSC828J-PJ01"
+    ]
+  },
+  {
+    "course_id": "CMSC828L",
+    "semester": "202701",
+    "name": "Advanced Topics in Information Processing; Representation Learning for Active Sensors",
+    "dept_id": "CMSC",
+    "department": "Computer Science",
+    "credits": "3",
+    "description": "This seminar will explore how to learn meaningful, generalizable, and transferable representations from physical sensing and scientific measurement modalities, including radar, sonar, LiDAR, cryo-EM, and beyond. We will examine how these modalities acquire and encode information, the physical principles governing their measurements, and the challenges they pose for representation learning. We will critically examine the assumptions of foundational representation learning methods underlying assumptions and investigate when and why techniques developed for natural images, language, and conventional audio may fail to generalize.We will take a deep dive into how measurement physics can inform the design of representations, tokenization strategies, model architectures, data augmentations, and learning objectives.",
+    "grading_method": [
+      "Regular"
+    ],
+    "gen_ed": [],
+    "core": [],
+    "relationships": {
+      "coreqs": null,
+      "prereqs": null,
+      "formerly": null,
+      "restrictions": null,
+      "additional_info": null,
+      "also_offered_as": null,
+      "credit_granted_for": null
+    },
+    "sections": [
+      "CMSC828L-0101",
+      "CMSC828L-PJ01"
+    ]
+  },
+  {
+    "course_id": "CMSC848T",
+    "semester": "202701",
+    "name": "Selected Topics in Information Processing; Frontiers in Multilingual AI",
+    "dept_id": "CMSC",
+    "department": "Computer Science",
+    "credits": "3",
+    "description": "Must be in the Computer Science Master's or Doctoral program; or permission of the instructor. This course examines multilingual AI as both a toolkit for solving real- world problems and a lens for identifying limitations of current methods . Topics include multilingual large language models, representation lear ning, cross-lingual transfer, fairness, inclusivity, and human-centered evaluation to design technology that supports user needs. Students will read and discuss research papers, and develop projects addressing issues  around the design and impact of multilingual AI.",
+    "grading_method": [
+      "Regular"
+    ],
+    "gen_ed": [],
+    "core": [],
+    "relationships": {
+      "coreqs": null,
+      "prereqs": null,
+      "formerly": null,
+      "restrictions": null,
+      "additional_info": null,
+      "also_offered_as": null,
+      "credit_granted_for": null
+    },
+    "sections": [
+      "CMSC848T-0101",
+      "CMSC848T-PJ01"
+    ]
+  },
+  {
+    "course_id": "CMSC858C",
+    "semester": "202701",
+    "name": "Advanced Topics in Theory of Computing; Randomized Algorithms",
+    "dept_id": "CMSC",
+    "department": "Computer Science",
+    "credits": "3",
+    "description": "It is well-understood by now that allowing algorithms to make random choices improves our capabilities in essentially every area of computer science, discrete math, and in various application areas. We will develop the underlying theory and various powerful techniques, and see applications in areas including networking, machine learning, and optimization. A basic exposure to probability, and strong interest in algorithms and general mathematical reasoning, are the main prerequisites.",
+    "grading_method": [
+      "Regular"
+    ],
+    "gen_ed": [],
+    "core": [],
+    "relationships": {
+      "coreqs": null,
+      "prereqs": null,
+      "formerly": null,
+      "restrictions": null,
+      "additional_info": null,
+      "also_offered_as": null,
+      "credit_granted_for": null
+    },
+    "sections": [
+      "CMSC858C-0101",
+      "CMSC858C-PJ01"
+    ]
+  },
+  {
+    "course_id": "CMSC858Y",
+    "semester": "202701",
+    "name": "Advanced Topics in Theory of Computing; Quantum Computer Systems",
+    "dept_id": "CMSC",
+    "department": "Computer Science",
+    "credits": "3",
+    "description": "Must be in the Computer Science Master's or Doctoral program; or permission of the instructor. This course explores topics in quantum computer systems design, including quantum programming, formal verification, compilation, operating systems, and error correction. Students will read and discuss selected research papers and undertake a semester-long research project, individually or in groups. A background in probability, linear algebra, and software systems (PL, architecture, or OS) is expected. Prior experience in quantum computing is helpful but not required.",
+    "grading_method": [
+      "Regular"
+    ],
+    "gen_ed": [],
+    "core": [],
+    "relationships": {
+      "coreqs": null,
+      "prereqs": null,
+      "formerly": null,
+      "restrictions": null,
+      "additional_info": null,
+      "also_offered_as": null,
+      "credit_granted_for": null
+    },
+    "sections": [
+      "CMSC858Y-0101",
+      "CMSC858Y-PJ01"
+    ]
+  },
+  {
+    "course_id": "CMSC878D",
+    "semester": "202701",
+    "name": "Advanced Topics in Numerical Methods",
+    "dept_id": "CMSC",
+    "department": "Computer Science",
+    "credits": "3",
+    "description": "",
+    "grading_method": [
+      "Regular"
+    ],
+    "gen_ed": [],
+    "core": [],
+    "relationships": {
+      "coreqs": null,
+      "prereqs": null,
+      "formerly": null,
+      "restrictions": null,
+      "additional_info": null,
+      "also_offered_as": null,
+      "credit_granted_for": null
+    },
+    "sections": [
+      "CMSC878D-0101",
+      "CMSC878D-PJ01"
+    ]
+  },
+  {
+    "course_id": "CMSC898",
+    "semester": "202701",
+    "name": "Pre-Candidacy Research",
+    "dept_id": "CMSC",
+    "department": "Computer Science",
+    "credits": "1",
+    "description": "",
+    "grading_method": [
+      "Regular"
+    ],
+    "gen_ed": [],
+    "core": [],
+    "relationships": {
+      "coreqs": null,
+      "prereqs": null,
+      "formerly": null,
+      "restrictions": null,
+      "additional_info": null,
+      "also_offered_as": null,
+      "credit_granted_for": null
+    },
+    "sections": []
+  },
+  {
+    "course_id": "CMSC899",
+    "semester": "202701",
+    "name": "Doctoral Dissertation Research",
+    "dept_id": "CMSC",
+    "department": "Computer Science",
+    "credits": "6",
+    "description": "",
+    "grading_method": [
+      "Sat-Fail"
+    ],
+    "gen_ed": [],
+    "core": [],
+    "relationships": {
+      "coreqs": null,
+      "prereqs": null,
+      "formerly": null,
+      "restrictions": null,
+      "additional_info": null,
+      "also_offered_as": null,
+      "credit_granted_for": null
+    },
+    "sections": []
+  }
+]
