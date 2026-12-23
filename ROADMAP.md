@@ -2,7 +2,7 @@
 
 ## Part 1: Data (Python)
 - [X] 1. Project scaffold + explore both APIs, save samples
-- [ ] 2. umd.io client: pagination, rate limiting, retries
+- [X] 2. umd.io client: pagination, rate limiting, retries
 - [ ] 3. Data models: times to minutes, TBA/online, discussions
 - [ ] 4. Save a full semester snapshot
 - [ ] 5. `search_sections` tool: filter by level, time, days, seats

@@ -16,7 +16,7 @@ DEFAULT_COURSES = ["CMSC131", "CMSC216", "CMSC330", "CMSC351"]
 
 
 def get(url, **params):
-    """Bare-bones GET. Chunk 2 replaces this with a client that retries."""
+    """Bare-bones GET for quick exploring. Real code uses pipeline/client.py."""
     resp = requests.get(url, params=params, timeout=30)
     resp.raise_for_status()
     time.sleep(0.25)  # be polite to free student-run APIs

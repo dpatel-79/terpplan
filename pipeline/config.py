@@ -9,3 +9,4 @@ DEPARTMENT = "CMSC"
 
 ROOT_DIR = Path(__file__).resolve().parent.parent
 SAMPLES_DIR = ROOT_DIR / "data" / "samples"
+RAW_DIR = ROOT_DIR / "data" / "raw"
