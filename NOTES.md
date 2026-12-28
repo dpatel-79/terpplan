@@ -1,8 +1,8 @@
 # API notes (Spring 2027)
 
 Full download on 2026-12-23: 81 CMSC courses, 181 sections, about 20 seconds.
-Meeting and instructor notes come from 47 of those sections
-(CMSC131, 216, 320, 330, 351, 389A, 425).
+Meeting notes come from 55 of those sections (CMSC115, 122, 125, 131, 216,
+298C, 320, 330, 351, 389A, 396H, 401, 425, 437), plus some from other departments.
 
 ## umd.io behavior
 - `/courses` can filter by `dept_id`. `/courses/sections` can't: it ignores
@@ -15,7 +15,7 @@ Meeting and instructor notes come from 47 of those sections
 ## Types
 - `seats`, `open_seats`, `waitlist` and `credits` are strings, not numbers.
   `"24" > 0` raises TypeError in Python, so convert to int when loading.
-- `instructors` is a list of names.
+- `instructors` is a list of names. It can be empty.
 
 ## Days and times
 - Days are one string: "MWF", "TuTh", "MW", "F". Tu and Th are two letters,
@@ -24,11 +24,13 @@ Meeting and instructor notes come from 47 of those sections
   so convert to minutes since midnight.
 
 ## Meetings
-- 38 of 47 sections have 2 meetings (all of CMSC131, 216, 330): lecture + discussion.
+- 42 of 55 sections have 2 meetings, usually lecture + discussion.
   A conflict check has to compare every meeting.
-- Lectures have an empty `classtype`; discussions say "Discussion".
-- No missing days or times in these 47. The other sections are unchecked,
-  so the code still has to handle missing values.
+- `classtype` is empty for lectures, otherwise "Discussion" or "Lab" (CMSC437).
+- An empty time can mean two different things:
+  - room "ONLINE" = async, can't conflict (CMSC401 has a TuTh lecture + this)
+  - room empty = time not announced, conflict unknown (seen in AMST857)
+- Online does NOT mean no time: AMST628I is online on Tu, 6:00pm-8:45pm.
 
 ## Prereqs
 - 47 of 81 courses have prereq text. 34 are null.
@@ -49,11 +51,14 @@ Patterns, easiest to hardest:
 
 ## Matching names to PlanetTerp
 - All 8 instructors of CMSC131, 216, 330, 351 match exactly.
+- Capital letters can differ: umd.io has "Aaron Kyei-Asare",
+  PlanetTerp has "Aaron Kyei-asare". Matching must ignore case.
 - PlanetTerp repeats names in `professors`, so dedupe.
 - CMSC330 lists both "Cliff Bakalian" and "Clifford Bakalian".
   Exact matching could miss some of his grades.
 
 ## Decisions
 - Convert types, days and times once, when loading.
+- Unknown days or times that don't make sense raise an error, not a silent guess.
 - Fall back to the description when prereqs are null.
 - Prereq result has 3 values: met / not met / needs review.

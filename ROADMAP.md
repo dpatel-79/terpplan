@@ -3,7 +3,7 @@
 ## Part 1: Data (Python)
 - [X] 1. Project scaffold + explore both APIs, save samples
 - [X] 2. umd.io client: pagination, rate limiting, retries
-- [ ] 3. Data models: times to minutes, TBA/online, discussions
+- [X] 3. Data models: times to minutes, TBA/online, discussions
 - [ ] 4. Save a full semester snapshot
 - [ ] 5. `search_sections` tool: filter by level, time, days, seats
 - [ ] 6. Reuse TerpMatch PlanetTerp client + caching
@@ -33,4 +33,4 @@
 - [ ] 22. Weekly calendar view
 - [ ] 23. Deploy, rate limiting, spending cap
 - [ ] 24. README: architecture diagram, eval results
-- [ ] 25. Demo video + mock interview
+- [ ] 25. Demo video
